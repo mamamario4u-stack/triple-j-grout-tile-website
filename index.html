@@ -212,7 +212,21 @@ img{display:block;max-width:100%}
   .hero-visual{display:none!important;}
   .hero-scene:after{height:190px!important;background:linear-gradient(180deg,transparent 0%,rgba(2,18,33,.35) 100%)!important;}
 }
-</style></head>
+</style><style>
+/* Center only the two highlighted text lines beneath the hero logo. */
+.hero-copy .tagline{
+  width:100%;
+  text-align:center;
+  align-self:stretch;
+}
+.hero-copy .hero-description{
+  width:100%;
+  max-width:410px;
+  margin:7px auto 14px;
+  text-align:center;
+}
+</style>
+</head>
 <body>
 <header class="site-header">
 <div class="wrap nav">

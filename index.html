@@ -43,7 +43,7 @@ img{display:block;max-width:100%}
 .hero-logo{width:min(100%,465px);height:auto;max-height:275px;object-fit:contain;object-position:left center;margin:0 0 2px -3px;filter:drop-shadow(0 4px 10px #0006)}
 .tagline{font-size:10px;font-weight:800;letter-spacing:.22em;color:#a5e0ff;white-space:nowrap;margin:7px 0 0}
 .hero-description{font-size:13px;line-height:1.4;color:#f2f6f9;max-width:410px;margin:7px 0 14px;text-shadow:0 1px 9px #00101c}
-.hero-actions{width:100%;display:flex;flex-direction:column;align-items:center;gap:9px}.hero-actions-primary{display:flex;flex-wrap:wrap;justify-content:center;gap:9px}.hero-call-button{min-width:178px;justify-content:center;background:#fff;color:#0b2033;border-color:#fff}.hero-call-button:hover{background:#eaf5fb}
+.hero-actions{width:100%;display:flex;flex-direction:column;align-items:center;gap:9px}.hero-actions-primary{display:flex;flex-wrap:wrap;justify-content:center;gap:9px}.hero-call-button{width:100%;max-width:330px;min-height:42px;justify-content:center;background:var(--bright-blue);color:#fff;border:1px solid var(--bright-blue);font-size:12px;padding:13px 18px}.hero-call-button:hover{background:#187fb5;border-color:#187fb5;color:#fff}
 .hero-visual{position:relative;min-width:0}
 .script-words{position:absolute;right:6%;top:10%;width:clamp(110px,8vw,126px);max-width:42%;height:auto;opacity:1;filter:drop-shadow(0 1px 5px #0007);z-index:3}
 .hero-scene:after{content:"";position:absolute;left:0;right:0;bottom:0;height:92px;z-index:0;background:linear-gradient(180deg,transparent 0%,#0315222b 45%,#03152268 100%);pointer-events:none}
@@ -193,6 +193,16 @@ img{display:block;max-width:100%}
 
 .hp-field{position:absolute!important;left:-10000px!important;width:1px!important;height:1px!important;overflow:hidden!important;}
 .form button:disabled{opacity:.7;cursor:wait;}
+
+/* Brief cinematic lightning effect on initial page load. */
+.lightning-intro{position:fixed;inset:0;z-index:9999;pointer-events:none;overflow:hidden;animation:lightning-screen 1.35s ease-out forwards}
+.lightning-intro::before{content:"";position:absolute;inset:0;background:rgba(190,225,255,.42);opacity:0;animation:lightning-flash 1.35s ease-out forwards}
+.lightning-bolt{position:absolute;top:-3vh;left:50%;width:min(32vw,360px);height:76vh;transform:translateX(-50%);filter:drop-shadow(0 0 7px #8ed5fa) drop-shadow(0 0 22px #fff);}
+.lightning-bolt path{fill:none;stroke:#fff;stroke-width:5;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:1100;stroke-dashoffset:1100;animation:lightning-draw .34s ease-out .08s forwards}
+@keyframes lightning-draw{to{stroke-dashoffset:0}}
+@keyframes lightning-flash{0%,7%,22%,100%{opacity:0}9%{opacity:.68}13%{opacity:.08}17%{opacity:.38}21%{opacity:0}}
+@keyframes lightning-screen{0%,86%{visibility:visible}100%{visibility:hidden}}
+@media(prefers-reduced-motion:reduce){.lightning-intro,.lightning-intro::before,.lightning-bolt path{animation:none!important}.lightning-intro{display:none}}
 </style>
 <style>.header-brand{display:flex;align-items:center;gap:10px;text-decoration:none}.header-lockup{width:68px!important;height:58px!important;object-fit:contain!important;max-width:none!important}.brand-type{display:flex;flex-direction:column;color:#f4f7fb;font-family:Georgia,serif;font-weight:700;letter-spacing:.13em;font-size:19px;line-height:1.05;white-space:nowrap}.brand-type small,.hero-wordmark small{font-family:Arial,sans-serif;font-size:8px;letter-spacing:.2em;font-weight:700;margin-top:4px}.hero-logo{width:min(100%,520px)!important;height:auto!important;object-fit:contain!important;filter:drop-shadow(0 8px 18px rgba(0,0,0,.22))}.hero-wordmark{font-family:Georgia,serif;font-size:clamp(25px,3vw,39px);font-weight:700;letter-spacing:.16em;color:#fff;line-height:1;margin:2px 0 12px;text-align:center;text-shadow:0 2px 10px rgba(0,0,0,.35)}.hero-wordmark small{display:block;font-size:10px;letter-spacing:.25em}</style><style>
 /* FINAL REFINED TRIPLE J BRAND LOCKUPS */
@@ -229,6 +239,11 @@ img{display:block;max-width:100%}
 </style>
 </head>
 <body>
+<div class="lightning-intro" aria-hidden="true">
+  <svg class="lightning-bolt" viewBox="0 0 320 760" preserveAspectRatio="none">
+    <path d="M190 -20 L112 185 L176 185 L74 405 L151 355 L104 570 L242 285 L168 315 L230 112 L174 145 Z"/>
+  </svg>
+</div>
 <header class="site-header">
 <div class="wrap nav">
 <a aria-label="Triple J Grout and Tile LLC home" class="header-brand" href="#home">
@@ -357,7 +372,7 @@ img{display:block;max-width:100%}
 <div class="contact-details" aria-label="Triple J contact information">
 <a class="contact-link" href="tel:+12065127046"><span class="sym" aria-hidden="true">☎</span><span><small>CALL TRIPLE J</small><b>(206) 512-7046</b></span></a>
 <a class="contact-link" href="mailto:jonathanperdeyt@gmail.com"><span class="sym" aria-hidden="true">✉</span><span><small>EMAIL US</small><b>jonathanperdeyt@gmail.com</b></span></a>
-<div class="contact-link"><span class="sym" aria-hidden="true">⌖</span><span><small>SERVICE AREA</small><b>Renton, Bellevue, Seattle &amp; surrounding communities</b></span></div>
+
 </div>
 </div>
 <form action="https://formspree.io/f/mqpqpznp" class="form" id="estimate-form" method="POST">

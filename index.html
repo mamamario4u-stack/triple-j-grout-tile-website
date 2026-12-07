@@ -459,5 +459,20 @@ estimateForm.addEventListener('submit', async (event) => {
 }
 </style>
 
+
+<style id="triple-j-expanded-results-gallery">
+/* Wider, larger three-across before-and-after gallery on desktop. */
+#results .wrap{width:min(1440px,96%)}
+#results .result-grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+#results .comparison{aspect-ratio:1.58;border-radius:7px}
+#results .result-caption{font-size:14px;padding:9px 2px 2px}
+#results .before,#results .after{font-size:10px;padding:5px 8px;top:9px}
+#results .slider-handle{width:32px;height:32px;font-size:17px}
+@media(max-width:700px){
+  #results .wrap{width:91.5%}
+  #results .result-grid{grid-template-columns:1fr!important;gap:22px!important}
+  #results .comparison{aspect-ratio:1.5!important}
+}
+</style>
 </body>
 </html>

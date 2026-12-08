@@ -259,14 +259,27 @@ img{display:block;max-width:100%}
 .faq-item summary:focus-visible{outline:2px solid #2b92cb;outline-offset:-3px}
 .faq-answer{padding:0 20px 18px;color:#596b79;font-size:13px;line-height:1.7}
 .faq-answer p{margin:0;max-width:760px}
- .reviews-section{position:relative;isolation:isolate;overflow:hidden;padding:72px 0 76px;background:linear-gradient(135deg,#e3edf7 0%,#d5e2f0 48%,#cbd9e9 100%);text-align:center;border-top:1px solid #d1deeb}
+ .reviews-section{position:relative;isolation:isolate;overflow:hidden;padding:76px 0 82px;background:linear-gradient(135deg,#e3edf7 0%,#d5e2f0 48%,#cbd9e9 100%);text-align:center;border-top:1px solid #d1deeb}
 .reviews-section:before{content:"";position:absolute;inset:0;z-index:-1;pointer-events:none;opacity:.42;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1600 430' preserveAspectRatio='none'%3E%3Cg fill='none' stroke='%236d8fb9' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath stroke-width='3' d='M70 0 L210 70 L165 103 L310 145 L270 183 L430 230 L390 268 L555 330 L520 365 L670 430 M210 70 L255 35 L300 48 M310 145 L370 115 L420 130 M430 230 L500 190 L555 205'/%3E%3Cpath stroke-width='2.6' d='M1530 0 L1390 58 L1430 93 L1280 142 L1320 177 L1160 225 L1200 265 L1035 320 L1075 360 L930 430 M1390 58 L1340 25 L1300 40 M1280 142 L1225 110 L1170 126 M1160 225 L1090 185 L1040 202'/%3E%3Cpath stroke-width='2.2' d='M800 0 L760 68 L810 95 L750 145 L790 175 L730 225 L770 260 L710 310' opacity='.55'/%3E%3C/g%3E%3C/svg%3E");background-size:cover;background-position:center;mix-blend-mode:multiply}
 .reviews-section:after{content:"";position:absolute;inset:0;z-index:-1;pointer-events:none;background:radial-gradient(ellipse at center,rgba(255,255,255,.46) 0%,rgba(255,255,255,.16) 48%,rgba(112,145,181,.08) 100%)}
-.reviews-inner{position:relative;z-index:1;max-width:700px;margin:0 auto}
-.reviews-section h2{margin-bottom:10px}
-.reviews-section p{margin:0 auto 20px;color:#61717e;font-size:14px;max-width:520px}
-.reviews-coming{display:inline-block;padding:9px 14px;border:1px solid #bfd0e2;border-radius:999px;color:#286d91;background:rgba(248,251,255,.82);font-size:10px;font-weight:800;letter-spacing:.12em}
-@media(max-width:700px){.faq-section{padding:56px 0 60px}.faq-item summary{padding:17px 48px 17px 15px;font-size:14px}.faq-answer{padding:0 15px 17px}.reviews-section{padding:50px 0}}
+.reviews-inner{position:relative;z-index:1;max-width:1160px;margin:0 auto}
+.reviews-section h2{margin:8px 0 34px;font-size:clamp(30px,3.4vw,44px);line-height:1.12;color:#10283b}
+.reviews-section .eyebrow{color:#267eaa;font-size:10px;font-weight:800;letter-spacing:.17em}
+.review-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:34px;align-items:stretch;text-align:left;padding:10px 12px 20px}
+.review-card{position:relative;isolation:isolate;display:flex;flex-direction:column;min-height:100%;padding:30px 30px 27px;border:1px solid rgba(255,255,255,.9);border-radius:22px;background:linear-gradient(155deg,rgba(255,255,255,.97),rgba(244,249,255,.94));box-shadow:0 18px 42px rgba(22,55,86,.17),0 3px 9px rgba(22,55,86,.08);}
+.review-card:before,.review-card:after{content:"";position:absolute;z-index:-1;inset:13px 12px;border-radius:22px;background:rgba(255,255,255,.45);border:1px solid rgba(82,150,198,.18);box-shadow:0 12px 26px rgba(22,55,86,.08)}
+.review-card:before{transform:translate(-13px,10px) rotate(-5deg)}
+.review-card:after{transform:translate(13px,7px) rotate(5deg);background:rgba(223,239,251,.58)}
+.review-author{display:flex;align-items:center;gap:13px;margin-bottom:17px}
+.review-avatar{width:48px;height:48px;flex:0 0 48px;border-radius:50%;display:grid;place-items:center;background:linear-gradient(145deg,#153c5b,#2d91c5);color:#fff;font-size:17px;font-weight:850;box-shadow:0 4px 12px rgba(20,75,115,.2)}
+.review-author strong{display:block;color:#12283b;font-size:17px;line-height:1.25}
+.review-author span{display:block;margin-top:3px;color:#71808c;font-size:11px;font-weight:650;letter-spacing:.04em}
+.review-bolts{display:flex;gap:5px;align-items:center;margin:0 0 17px;color:#37baff;text-shadow:0 0 7px rgba(48,177,255,.5),0 0 16px rgba(48,177,255,.28);font-size:25px;line-height:1}
+.review-bolts span{display:inline-block}
+.review-copy{color:#304354;font-size:14px;line-height:1.72;margin:0 0 15px}
+.review-copy:last-of-type{margin-bottom:22px}
+.review-footer{margin-top:auto;padding-top:15px;border-top:1px solid #e3edf5;color:#5e7180;font-size:11px;font-weight:750;letter-spacing:.07em;text-transform:uppercase}
+@media(max-width:760px){.faq-section{padding:56px 0 60px}.faq-item summary{padding:17px 48px 17px 15px;font-size:14px}.faq-answer{padding:0 15px 17px}.reviews-section{padding:52px 0 60px}.review-grid{grid-template-columns:1fr;gap:26px;padding:8px 8px 16px}.review-card{padding:25px 22px}.reviews-section h2{margin-bottom:26px}}
 </style>
 
 </head>
@@ -422,8 +435,21 @@ img{display:block;max-width:100%}
   <div class="wrap reviews-inner">
     <div class="eyebrow">REAL EXPERIENCES. REAL CUSTOMERS.</div>
     <h2>Customer Reviews</h2>
-    <p>We’re getting this section ready. Check back soon to read genuine feedback from Triple J customers.</p>
-    <span class="reviews-coming">CUSTOMER REVIEWS COMING SOON</span>
+    <div class="review-grid">
+      <article class="review-card">
+        <div class="review-author"><div class="review-avatar" aria-hidden="true">CP</div><div><strong>Cornel Perde</strong><span>Customer review</span></div></div>
+        <div class="review-bolts" role="img" aria-label="Five out of five"><span>ϟ</span><span>ϟ</span><span>ϟ</span><span>ϟ</span><span>ϟ</span></div>
+        <p class="review-copy">I highly recommend Triple J Grout and Tile! Jonathan did excellent work at our home. His workmanship was outstanding, he paid attention to detail, and everything was done with care and professionalism. We were very happy with the quality of his work and the final results.</p>
+        <p class="review-copy">It’s great to see him starting his own business, and I wish him continued success. If you’re looking for quality grout and tile work, I definitely recommend Triple J Grout and Tile!</p>
+        <div class="review-footer">Five-star review · Cornel Perde</div>
+      </article>
+      <article class="review-card">
+        <div class="review-author"><div class="review-avatar" aria-hidden="true">RR</div><div><strong>Ruben Ryapolov</strong><span>Customer review</span></div></div>
+        <div class="review-bolts" role="img" aria-label="Five out of five"><span>ϟ</span><span>ϟ</span><span>ϟ</span><span>ϟ</span><span>ϟ</span></div>
+        <p class="review-copy">Johnathan did the tile grout at my new house. Hard worker, easy to communicate with and got it done. Good guy, would recommend!</p>
+        <div class="review-footer">Five-star review · Ruben Ryapolov</div>
+      </article>
+    </div>
   </div>
 </section>
 

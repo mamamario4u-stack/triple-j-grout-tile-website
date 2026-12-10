@@ -702,5 +702,136 @@ estimateForm.addEventListener('submit', async (event) => {
 }
 </style>
 
+
+<style id="triple-j-mobile-breathing-room">
+/* Mobile refinement: calmer spacing, clearer hierarchy, and less visual density. */
+@media (max-width:700px){
+  html{scroll-padding-top:70px}
+  .wrap{width:90.5%}
+  .site-header,.nav{height:66px}
+  .nav{gap:10px}
+  .header-lockup{width:clamp(145px,44vw,184px)!important;max-height:46px!important}
+  .menu-toggle{padding:9px 11px;border-radius:8px}
+  .navlinks{top:66px;padding:18px 5% 22px;gap:17px}
+  .navlinks a{font-size:14px;padding:3px 0}
+
+  .hero-copy{padding:30px 6% 30px!important}
+  .hero-logo{max-height:220px!important}
+  .tagline{font-size:9px;line-height:1.7;letter-spacing:.13em}
+  .hero-copy .hero-description{max-width:340px;font-size:14px;line-height:1.75;margin:12px auto 20px}
+  .hero-actions-primary{gap:10px!important}
+  .hero-actions-primary .btn,.hero-call-button{min-height:48px;padding:13px 12px;font-size:12px}
+  .hero-call-button{margin-top:10px}
+
+  .service-ribbon{padding:16px 0 18px}
+  .ribbon-grid{column-gap:10px;row-gap:17px}
+  .ribbon-item{padding:5px 9px}
+  .ribbon-item strong{font-size:15px;line-height:1.35}
+  .ribbon-item p{font-size:10px;line-height:1.5;margin-top:4px}
+
+  .results{padding:42px 0 38px}
+  .results-header{margin-bottom:22px}
+  .results-title h2{font-size:clamp(30px,8vw,36px);line-height:1.15;margin:0 0 10px}
+  .results-title p{font-size:13px;line-height:1.7}
+  .view-projects{margin-top:16px}
+  #results .wrap{width:90.5%}
+  #results .result-grid{gap:27px!important}
+  #results .comparison{aspect-ratio:1.35!important;border-radius:10px}
+  #results .result-caption{font-size:13px;line-height:1.5;padding:10px 2px 0}
+
+  .quality-band.epoxy-quality-band .quality-photo{min-height:170px;height:170px}
+  .quality-band.epoxy-quality-band .quality-photo img{min-height:170px;height:170px}
+  .quality-band.epoxy-quality-band .quality-content{padding:32px 6%!important}
+  .epoxy-quality-band .quality-copy h2,.quality-copy h2{font-size:clamp(27px,7vw,32px);line-height:1.18;margin:5px 0 13px}
+  .epoxy-quality-band .quality-copy p{font-size:13px;line-height:1.75;margin-bottom:17px}
+  .epoxy-quality-band .epoxy-benefits.epoxy-points{gap:13px}
+  .epoxy-quality-band .epoxy-points li{font-size:13px;line-height:1.6}
+  .quality-list{gap:13px 16px;padding-top:19px}
+  .quality-list li{font-size:12px;line-height:1.55}
+  .quality-band.epoxy-quality-band .epoxy-product-photo{min-height:195px;height:195px}
+  .quality-band.epoxy-quality-band .epoxy-product-photo img{min-height:195px;height:195px}
+
+  .packages,.package-section,#packages{padding-top:44px;padding-bottom:44px}
+  .package-grid{gap:22px!important;width:100%}
+  .package{padding:23px 20px!important;border-radius:12px}
+  .package-tier{margin-bottom:12px;padding:7px 10px}
+  .package h3{font-size:22px;line-height:1.2;margin:8px 0 10px}
+  .package p,.package li{font-size:13px;line-height:1.7}
+  .package-photo{margin:12px 0 17px;border-radius:8px}
+  .package-photo span{font-size:9px;padding:7px 9px}
+  .package .btn{min-height:46px;margin-top:12px}
+  .package-disclaimer{font-size:11px;line-height:1.7;margin-top:22px;padding:0 5px}
+
+  .reviews-section{padding:48px 0 52px!important}
+  .reviews-inner{width:90.5%;margin:0 auto}
+  .reviews-section h2{font-size:clamp(29px,7.5vw,35px);line-height:1.18;margin:9px 0 24px!important}
+  .review-grid{gap:18px!important;padding:4px 0 10px!important}
+  .review-card{padding:23px 20px!important;border-radius:15px;box-shadow:0 8px 22px rgba(22,55,86,.10)!important}
+  .review-card:before,.review-card:after{display:none!important}
+  .review-author{gap:11px;margin-bottom:14px}
+  .review-avatar{width:42px;height:42px;flex-basis:42px;font-size:15px}
+  .review-author strong{font-size:15px;line-height:1.35}
+  .review-bolts{font-size:21px;margin-bottom:13px;text-shadow:none}
+  .review-copy{font-size:13px;line-height:1.75;margin-bottom:13px}
+  .review-footer{font-size:10px;line-height:1.5;padding-top:13px}
+
+  .contact{padding-top:44px;padding-bottom:44px}
+  .contact-grid{gap:26px!important}
+  .contact-copy h2{font-size:clamp(29px,7.5vw,34px)!important;line-height:1.18;margin-bottom:12px}
+  .contact-copy p{font-size:13px;line-height:1.75}
+  .contact-steps{gap:17px;margin:23px 0}
+  .contact-steps>div{gap:13px}
+  .contact-steps strong{font-size:13px;line-height:1.5}
+  .contact-steps small{font-size:12px;line-height:1.6}
+  .contact-help{margin-top:26px;padding-left:15px}
+  .form{padding:23px 19px!important;border-radius:12px}
+  .form h3{font-size:25px;line-height:1.2}
+  .form>p{font-size:13px;line-height:1.65;margin:8px 0 18px}
+  .fields{gap:15px}
+  .field{gap:7px}
+  .field label{font-size:12px}
+  .field input,.field textarea,.field select{min-height:46px;padding:12px;font-size:14px;border-radius:7px}
+  .field textarea{min-height:105px}
+  .form button{min-height:49px;margin-top:17px}
+  .form-note,.form-privacy{font-size:11px;line-height:1.65}
+  .form-contact-details{padding:15px 14px!important;border-radius:9px}
+  .form-contact-details .contact-link b{font-size:14px}
+
+  .faq-section{padding:46px 0 50px!important}
+  .faq-section .section-head{margin-bottom:24px;padding:0 3px}
+  .faq-section .section-head h2{font-size:clamp(29px,7.5vw,35px);line-height:1.18;margin:9px 0 12px}
+  .faq-section .section-head p{font-size:13px;line-height:1.7}
+  .faq-list{border-top:1px solid #dfe6eb}
+  .faq-item{background:rgba(255,255,255,.78)}
+  .faq-item summary{padding:19px 42px 19px 15px;font-size:13px;line-height:1.55}
+  .faq-item summary:after{right:15px}
+  .faq-answer{padding:0 15px 19px;font-size:13px;line-height:1.75}
+
+  .site-footer{padding:28px 0 20px}
+  .footer-row{gap:22px!important}
+  .footer-brand img{max-width:205px!important}
+  .footer-links{gap:12px 18px;font-size:12px}
+  .footer-contact{gap:9px;font-size:12px;line-height:1.6}
+  .copyright{font-size:10px;line-height:1.6;margin-top:20px;padding-top:14px}
+}
+@media(max-width:390px){
+  .wrap,#results .wrap,.reviews-inner{width:89%}
+  .hero-copy{padding:27px 5% 28px!important}
+  .hero-logo{max-height:195px!important}
+  .hero-actions-primary{flex-direction:column;gap:10px!important}
+  .hero-actions-primary .btn{width:100%}
+  .hero-call-button{margin-top:9px}
+  .ribbon-item strong{font-size:14px}
+  #results .comparison{aspect-ratio:1.25!important}
+  .package{padding:21px 17px!important}
+  .review-card{padding:21px 17px!important}
+  .form{padding:21px 16px!important}
+}
+@media(prefers-reduced-motion:reduce){
+  .reveal{animation:none!important}
+  html{scroll-behavior:auto}
+}
+</style>
+
 </body>
 </html>

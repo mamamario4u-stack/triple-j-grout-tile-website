@@ -1778,5 +1778,188 @@ estimateForm.addEventListener('submit', async (event) => {
 @media(prefers-reduced-motion:reduce){.owner-about *{scroll-behavior:auto!important}}
 </style>
 
+
+
+<style id="triple-j-iphone-cleanup-dec10">
+/* iPhone-only refinements: desktop and larger screens remain unchanged. */
+@media screen and (max-width: 600px) and (hover: none) and (pointer: coarse) {
+  /* A shorter, balanced epoxy feature with a tighter brush crop and calmer center panel. */
+  .quality-band.epoxy-quality-band {
+    grid-template-columns: 24% 52% 24% !important;
+    min-height: 250px !important;
+    height: 250px !important;
+    overflow: hidden !important;
+  }
+  .quality-band.epoxy-quality-band .quality-photo,
+  .quality-band.epoxy-quality-band .epoxy-product-photo {
+    min-height: 250px !important;
+    height: 250px !important;
+    overflow: hidden !important;
+  }
+  .quality-band.epoxy-quality-band .quality-photo img,
+  .quality-band.epoxy-quality-band .epoxy-product-photo img {
+    width: 100% !important;
+    height: 100% !important;
+    min-height: 0 !important;
+    object-fit: cover !important;
+  }
+  .quality-band.epoxy-quality-band .quality-photo img {
+    object-position: 58% center !important;
+    transform: scale(1.08) !important;
+  }
+  .quality-band.epoxy-quality-band .epoxy-product-photo img {
+    object-position: 54% center !important;
+  }
+  .quality-band.epoxy-quality-band .quality-content {
+    min-width: 0 !important;
+    height: 250px !important;
+    padding: 12px 8px !important;
+    display: flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    overflow: hidden !important;
+  }
+  .quality-band.epoxy-quality-band .quality-copy { width: 100% !important; min-width: 0 !important; }
+  .quality-band.epoxy-quality-band .quality-copy .eyebrow {
+    font-size: 7px !important;
+    line-height: 1.35 !important;
+    letter-spacing: .17em !important;
+    margin: 0 0 5px !important;
+  }
+  .quality-band.epoxy-quality-band .quality-copy h2 {
+    font-size: clamp(16px, 4.3vw, 20px) !important;
+    line-height: 1.08 !important;
+    margin: 0 0 8px !important;
+    letter-spacing: -.025em !important;
+  }
+  .quality-band.epoxy-quality-band .epoxy-benefits,
+  .quality-band.epoxy-quality-band .epoxy-points {
+    display: grid !important;
+    grid-template-columns: 1fr !important;
+    gap: 5px !important;
+    margin: 7px 0 9px !important;
+    padding: 0 !important;
+    list-style: none !important;
+  }
+  .quality-band.epoxy-quality-band .epoxy-benefits li,
+  .quality-band.epoxy-quality-band .epoxy-points li {
+    margin: 0 !important;
+    font-size: 8px !important;
+    line-height: 1.25 !important;
+    text-align: center !important;
+  }
+  .quality-band.epoxy-quality-band .epoxy-benefits li b,
+  .quality-band.epoxy-quality-band .epoxy-points li b {
+    font-size: 8px !important;
+    line-height: 1.25 !important;
+    font-weight: 700 !important;
+  }
+  .quality-band.epoxy-quality-band .quality-copy .btn {
+    min-height: 31px !important;
+    padding: 8px 10px !important;
+    font-size: 9px !important;
+    line-height: 1.1 !important;
+    white-space: nowrap !important;
+    margin-top: 3px !important;
+  }
+  .quality-band.epoxy-quality-band .epoxy-product-photo span {
+    left: 4px !important; right: 4px !important; bottom: 5px !important;
+    font-size: 6px !important; letter-spacing: .08em !important;
+    padding: 4px 3px !important; text-align: center !important;
+  }
+
+  /* Show the three restoration packages side by side on iPhone. */
+  .packages, .package-section, #packages {
+    padding-top: 30px !important;
+    padding-bottom: 30px !important;
+  }
+  #packages .wrap { width: 94% !important; }
+  #packages .section-head { margin: 0 auto 16px !important; }
+  #packages .section-head .eyebrow {
+    font-size: 8px !important; letter-spacing: .16em !important;
+    line-height: 1.4 !important;
+  }
+  #packages .section-head h2 {
+    font-size: clamp(27px, 7.8vw, 34px) !important;
+    line-height: 1.08 !important;
+    margin: 7px 0 !important;
+  }
+  #packages .section-head p {
+    font-size: 11px !important;
+    line-height: 1.45 !important;
+    max-width: 340px !important;
+    margin: 0 auto !important;
+  }
+  #packages .package-grid {
+    display: grid !important;
+    grid-template-columns: repeat(3, minmax(0, 1fr)) !important;
+    gap: 7px !important;
+    width: 100% !important;
+    max-width: none !important;
+    margin: 0 !important;
+    align-items: stretch !important;
+  }
+  #packages .package {
+    min-width: 0 !important;
+    padding: 10px 8px !important;
+    border-radius: 9px !important;
+    overflow: hidden !important;
+  }
+  #packages .package-tier {
+    font-size: 8px !important;
+    letter-spacing: .12em !important;
+    padding: 5px 6px !important;
+    margin: 0 0 8px !important;
+  }
+  #packages .package .number {
+    font-size: 7px !important;
+    letter-spacing: .12em !important;
+    line-height: 1.3 !important;
+  }
+  #packages .package h3 {
+    font-size: 13px !important;
+    line-height: 1.15 !important;
+    margin: 6px 0 8px !important;
+    overflow-wrap: anywhere !important;
+  }
+  #packages .package-photo {
+    aspect-ratio: 1 / 1 !important;
+    margin: 5px 0 8px !important;
+    border-radius: 6px !important;
+  }
+  #packages .package-photo span {
+    left: 3px !important; right: 3px !important; bottom: 3px !important;
+    font-size: 5px !important; line-height: 1.2 !important;
+    letter-spacing: .04em !important; padding: 3px !important;
+  }
+  #packages .package p,
+  #packages .package li {
+    font-size: 9px !important;
+    line-height: 1.4 !important;
+    overflow-wrap: anywhere !important;
+  }
+  #packages .package p { margin: 0 0 7px !important; }
+  #packages .package ul { padding-left: 12px !important; margin: 4px 0 9px !important; }
+  #packages .package li { margin: 4px 0 !important; }
+  #packages .package .btn {
+    align-self: stretch !important;
+    justify-content: center !important;
+    min-height: 34px !important;
+    padding: 7px 4px !important;
+    margin-top: auto !important;
+    font-size: 8px !important;
+    line-height: 1.15 !important;
+    white-space: normal !important;
+    text-align: center !important;
+  }
+  #packages .package-disclaimer {
+    font-size: 9px !important;
+    line-height: 1.45 !important;
+    margin-top: 13px !important;
+    padding: 0 3px !important;
+  }
+}
+</style>
+
 </body>
 </html>

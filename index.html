@@ -265,7 +265,7 @@ img{display:block;max-width:100%}
 .reviews-inner{position:relative;z-index:1;max-width:1160px;margin:0 auto}
 .reviews-section h2{margin:8px 0 34px;font-size:clamp(30px,3.4vw,44px);line-height:1.12;color:#10283b}
 .reviews-section .eyebrow{color:#267eaa;font-size:10px;font-weight:800;letter-spacing:.17em}
-.review-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:34px;align-items:stretch;text-align:left;padding:10px 12px 20px}
+.review-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px;align-items:stretch;text-align:left;padding:10px 12px 20px}
 .review-card{position:relative;isolation:isolate;display:flex;flex-direction:column;min-height:100%;padding:30px 30px 27px;border:1px solid rgba(255,255,255,.9);border-radius:22px;background:linear-gradient(155deg,rgba(255,255,255,.97),rgba(244,249,255,.94));box-shadow:0 18px 42px rgba(22,55,86,.17),0 3px 9px rgba(22,55,86,.08);}
 .review-card:before,.review-card:after{content:"";position:absolute;z-index:-1;inset:13px 12px;border-radius:22px;background:rgba(255,255,255,.45);border:1px solid rgba(82,150,198,.18);box-shadow:0 12px 26px rgba(22,55,86,.08)}
 .review-card:before{transform:translate(-13px,10px) rotate(-5deg)}
@@ -279,6 +279,7 @@ img{display:block;max-width:100%}
 .review-copy{color:#304354;font-size:14px;line-height:1.72;margin:0 0 15px}
 .review-copy:last-of-type{margin-bottom:22px}
 .review-footer{margin-top:auto;padding-top:15px;border-top:1px solid #e3edf5;color:#5e7180;font-size:11px;font-weight:750;letter-spacing:.07em;text-transform:uppercase}
+@media(max-width:980px){.review-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:26px}}
 @media(max-width:760px){.faq-section{padding:56px 0 60px}.faq-item summary{padding:17px 48px 17px 15px;font-size:14px}.faq-answer{padding:0 15px 17px}.reviews-section{padding:52px 0 60px}.review-grid{grid-template-columns:1fr;gap:26px;padding:8px 8px 16px}.review-card{padding:25px 22px}.reviews-section h2{margin-bottom:26px}}
 </style>
 
@@ -432,6 +433,12 @@ img{display:block;max-width:100%}
         <div class="review-bolts" role="img" aria-label="Five out of five"><span>ϟ</span><span>ϟ</span><span>ϟ</span><span>ϟ</span><span>ϟ</span></div>
         <p class="review-copy">Johnathan did the tile grout at my new house. Hard worker, easy to communicate with and got it done. Good guy, would recommend!</p>
         <div class="review-footer">Five-star review · Ruben Ryapolov</div>
+      </article>
+      <article class="review-card">
+        <div class="review-author"><div class="review-avatar" aria-hidden="true" style="font-size:14px">BMB</div><div><strong>BMB Big Man Beats</strong><span>Customer review · Great price</span></div></div>
+        <div class="review-bolts" role="img" aria-label="Five out of five"><span>ϟ</span><span>ϟ</span><span>ϟ</span><span>ϟ</span><span>ϟ</span></div>
+        <p class="review-copy">I had a fantastic experience with Johnathan! He redid my grout lines and resealed all the corners, making everything look clean and brand new again. The entire process was quick, easy, and hassle-free, and I haven't had any issues with mold since. Johnathan was incredibly friendly, professional, and efficient. I really appreciated his attention to detail and the quality of his work. I would highly recommend him to anyone looking for reliable, professional, and quality service!</p>
+        <div class="review-footer">Five-star review · BMB Big Man Beats</div>
       </article>
     </div>
   </div>

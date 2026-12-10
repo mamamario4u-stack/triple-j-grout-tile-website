@@ -206,14 +206,212 @@ img{display:block;max-width:100%}
 .form-bottom-contact .form-contact-details{display:flex;flex-wrap:wrap;gap:12px 22px;align-items:center}
 .form-bottom-contact .contact-link{display:flex;align-items:center;gap:10px;text-decoration:none}
 @media(max-width:600px){.form-bottom-contact .form-contact-details{flex-direction:column;align-items:flex-start;gap:12px}}
+
+
+/* Triple J mobile-only refinements requested Dec 10. Desktop rules are untouched. */
+@media (max-width: 760px){
+  /* Move directly from the hero into the before/after gallery. */
+  .service-ribbon{display:none!important}
+
+  /* Keep the quality feature as a compact three-part horizontal composition. */
+  .quality-band.epoxy-quality-band{
+    display:grid!important;
+    grid-template-columns:minmax(0, .82fr) minmax(0, 1.55fr) minmax(0, .82fr)!important;
+    min-height:190px!important;
+    align-items:stretch!important;
+  }
+  .quality-band.epoxy-quality-band .quality-photo{
+    display:block!important;
+    min-height:190px!important;
+    height:100%!important;
+  }
+  .quality-band.epoxy-quality-band .quality-photo img{
+    position:absolute!important;inset:0!important;width:100%!important;height:100%!important;
+    object-fit:cover!important;object-position:center!important;
+  }
+  .quality-band.epoxy-quality-band .quality-photo:after{opacity:.12}
+  .quality-band.epoxy-quality-band .quality-content{
+    display:flex!important;align-items:center!important;justify-content:center!important;
+    min-width:0!important;padding:14px 9px!important;text-align:center!important;
+  }
+  .quality-band.epoxy-quality-band .quality-copy h2{
+    font-size:clamp(17px,4.8vw,23px)!important;line-height:1.12!important;
+    margin:0 0 7px!important;
+  }
+  .quality-band.epoxy-quality-band .quality-copy p{
+    font-size:10px!important;line-height:1.45!important;margin:0!important;
+  }
+  .quality-band.epoxy-quality-band .quality-list{display:none!important}
+
+  /* Keep all three testimonials visible in one horizontal row on phones. */
+  .reviews-section .review-grid{
+    display:grid!important;grid-template-columns:repeat(3,minmax(0,1fr))!important;
+    gap:7px!important;padding:7px 0 12px!important;align-items:stretch!important;
+  }
+  .reviews-section .review-card{
+    min-width:0!important;padding:11px 8px!important;border-radius:12px!important;
+    box-shadow:0 5px 14px rgba(22,55,86,.09)!important;
+  }
+  .reviews-section .review-card:before,.reviews-section .review-card:after{display:none!important}
+  .reviews-section .review-author{display:block!important;margin-bottom:7px!important}
+  .reviews-section .review-avatar{width:29px!important;height:29px!important;margin:0 auto 5px!important;font-size:10px!important}
+  .reviews-section .review-author strong{display:block!important;font-size:9px!important;line-height:1.2!important;overflow-wrap:anywhere}
+  .reviews-section .review-author span{display:block!important;font-size:8px!important;line-height:1.2!important}
+  .reviews-section .review-bolts{font-size:9px!important;letter-spacing:0!important;margin:4px 0!important}
+  .reviews-section .review-copy{font-size:8px!important;line-height:1.4!important;margin:5px 0!important;overflow-wrap:anywhere}
+  .reviews-section .review-footer{font-size:7px!important;line-height:1.25!important;padding-top:6px!important;margin-top:auto!important}
+}
+
+/* Landscape phones retain the mobile hierarchy; hide the decorative shower visual. */
+@media (max-width: 900px) and (orientation: landscape) and (max-height: 500px){
+  .hero-visual{display:none!important}
+  .hero-scene{min-height:0!important}
+  .hero-main{min-height:0!important}
+  .hero-copy{padding-top:16px!important;padding-bottom:16px!important}
+  .hero-logo{max-height:125px!important}
+  .hero-actions{margin-top:10px!important}
+}
+
 </style>
-<style>.header-brand{display:flex;align-items:center;gap:10px;text-decoration:none}.header-lockup{width:68px!important;height:58px!important;object-fit:contain!important;max-width:none!important}.brand-type{display:flex;flex-direction:column;color:#f4f7fb;font-family:Georgia,serif;font-weight:700;letter-spacing:.13em;font-size:19px;line-height:1.05;white-space:nowrap}.brand-type small,.hero-wordmark small{font-family:Arial,sans-serif;font-size:8px;letter-spacing:.2em;font-weight:700;margin-top:4px}.hero-logo{width:min(100%,520px)!important;height:auto!important;object-fit:contain!important;filter:drop-shadow(0 8px 18px rgba(0,0,0,.22))}.hero-wordmark{font-family:Georgia,serif;font-size:clamp(25px,3vw,39px);font-weight:700;letter-spacing:.16em;color:#fff;line-height:1;margin:2px 0 12px;text-align:center;text-shadow:0 2px 10px rgba(0,0,0,.35)}.hero-wordmark small{display:block;font-size:10px;letter-spacing:.25em}</style><style>
+<style>.header-brand{display:flex;align-items:center;gap:10px;text-decoration:none}.header-lockup{width:68px!important;height:58px!important;object-fit:contain!important;max-width:none!important}.brand-type{display:flex;flex-direction:column;color:#f4f7fb;font-family:Georgia,serif;font-weight:700;letter-spacing:.13em;font-size:19px;line-height:1.05;white-space:nowrap}.brand-type small,.hero-wordmark small{font-family:Arial,sans-serif;font-size:8px;letter-spacing:.2em;font-weight:700;margin-top:4px}.hero-logo{width:min(100%,520px)!important;height:auto!important;object-fit:contain!important;filter:drop-shadow(0 8px 18px rgba(0,0,0,.22))}.hero-wordmark{font-family:Georgia,serif;font-size:clamp(25px,3vw,39px);font-weight:700;letter-spacing:.16em;color:#fff;line-height:1;margin:2px 0 12px;text-align:center;text-shadow:0 2px 10px rgba(0,0,0,.35)}.hero-wordmark small{display:block;font-size:10px;letter-spacing:.25em}
+
+/* Triple J mobile-only refinements requested Dec 10. Desktop rules are untouched. */
+@media (max-width: 760px){
+  /* Move directly from the hero into the before/after gallery. */
+  .service-ribbon{display:none!important}
+
+  /* Keep the quality feature as a compact three-part horizontal composition. */
+  .quality-band.epoxy-quality-band{
+    display:grid!important;
+    grid-template-columns:minmax(0, .82fr) minmax(0, 1.55fr) minmax(0, .82fr)!important;
+    min-height:190px!important;
+    align-items:stretch!important;
+  }
+  .quality-band.epoxy-quality-band .quality-photo{
+    display:block!important;
+    min-height:190px!important;
+    height:100%!important;
+  }
+  .quality-band.epoxy-quality-band .quality-photo img{
+    position:absolute!important;inset:0!important;width:100%!important;height:100%!important;
+    object-fit:cover!important;object-position:center!important;
+  }
+  .quality-band.epoxy-quality-band .quality-photo:after{opacity:.12}
+  .quality-band.epoxy-quality-band .quality-content{
+    display:flex!important;align-items:center!important;justify-content:center!important;
+    min-width:0!important;padding:14px 9px!important;text-align:center!important;
+  }
+  .quality-band.epoxy-quality-band .quality-copy h2{
+    font-size:clamp(17px,4.8vw,23px)!important;line-height:1.12!important;
+    margin:0 0 7px!important;
+  }
+  .quality-band.epoxy-quality-band .quality-copy p{
+    font-size:10px!important;line-height:1.45!important;margin:0!important;
+  }
+  .quality-band.epoxy-quality-band .quality-list{display:none!important}
+
+  /* Keep all three testimonials visible in one horizontal row on phones. */
+  .reviews-section .review-grid{
+    display:grid!important;grid-template-columns:repeat(3,minmax(0,1fr))!important;
+    gap:7px!important;padding:7px 0 12px!important;align-items:stretch!important;
+  }
+  .reviews-section .review-card{
+    min-width:0!important;padding:11px 8px!important;border-radius:12px!important;
+    box-shadow:0 5px 14px rgba(22,55,86,.09)!important;
+  }
+  .reviews-section .review-card:before,.reviews-section .review-card:after{display:none!important}
+  .reviews-section .review-author{display:block!important;margin-bottom:7px!important}
+  .reviews-section .review-avatar{width:29px!important;height:29px!important;margin:0 auto 5px!important;font-size:10px!important}
+  .reviews-section .review-author strong{display:block!important;font-size:9px!important;line-height:1.2!important;overflow-wrap:anywhere}
+  .reviews-section .review-author span{display:block!important;font-size:8px!important;line-height:1.2!important}
+  .reviews-section .review-bolts{font-size:9px!important;letter-spacing:0!important;margin:4px 0!important}
+  .reviews-section .review-copy{font-size:8px!important;line-height:1.4!important;margin:5px 0!important;overflow-wrap:anywhere}
+  .reviews-section .review-footer{font-size:7px!important;line-height:1.25!important;padding-top:6px!important;margin-top:auto!important}
+}
+
+/* Landscape phones retain the mobile hierarchy; hide the decorative shower visual. */
+@media (max-width: 900px) and (orientation: landscape) and (max-height: 500px){
+  .hero-visual{display:none!important}
+  .hero-scene{min-height:0!important}
+  .hero-main{min-height:0!important}
+  .hero-copy{padding-top:16px!important;padding-bottom:16px!important}
+  .hero-logo{max-height:125px!important}
+  .hero-actions{margin-top:10px!important}
+}
+
+</style><style>
 /* FINAL REFINED TRIPLE J BRAND LOCKUPS */
 .header-brand{display:flex!important;align-items:center!important;flex:0 0 auto!important;min-width:0!important;}
 .header-lockup{display:block!important;width:clamp(176px,18vw,248px)!important;height:auto!important;max-height:58px!important;object-fit:contain!important;object-position:left center!important;max-width:none!important;}
 .hero-logo{display:block!important;width:min(100%,520px)!important;height:auto!important;max-height:300px!important;object-fit:contain!important;object-position:center!important;margin:0 auto 4px!important;filter:drop-shadow(0 5px 14px rgba(0,0,0,.24))!important;}
 .footer-brand img{display:block!important;width:min(230px,100%)!important;height:auto!important;max-height:62px!important;object-fit:contain!important;}
 @media(max-width:760px){.header-lockup{width:clamp(138px,42vw,190px)!important;max-height:48px!important}.hero-logo{width:min(100%,430px)!important;max-height:250px!important}}
+
+
+/* Triple J mobile-only refinements requested Dec 10. Desktop rules are untouched. */
+@media (max-width: 760px){
+  /* Move directly from the hero into the before/after gallery. */
+  .service-ribbon{display:none!important}
+
+  /* Keep the quality feature as a compact three-part horizontal composition. */
+  .quality-band.epoxy-quality-band{
+    display:grid!important;
+    grid-template-columns:minmax(0, .82fr) minmax(0, 1.55fr) minmax(0, .82fr)!important;
+    min-height:190px!important;
+    align-items:stretch!important;
+  }
+  .quality-band.epoxy-quality-band .quality-photo{
+    display:block!important;
+    min-height:190px!important;
+    height:100%!important;
+  }
+  .quality-band.epoxy-quality-band .quality-photo img{
+    position:absolute!important;inset:0!important;width:100%!important;height:100%!important;
+    object-fit:cover!important;object-position:center!important;
+  }
+  .quality-band.epoxy-quality-band .quality-photo:after{opacity:.12}
+  .quality-band.epoxy-quality-band .quality-content{
+    display:flex!important;align-items:center!important;justify-content:center!important;
+    min-width:0!important;padding:14px 9px!important;text-align:center!important;
+  }
+  .quality-band.epoxy-quality-band .quality-copy h2{
+    font-size:clamp(17px,4.8vw,23px)!important;line-height:1.12!important;
+    margin:0 0 7px!important;
+  }
+  .quality-band.epoxy-quality-band .quality-copy p{
+    font-size:10px!important;line-height:1.45!important;margin:0!important;
+  }
+  .quality-band.epoxy-quality-band .quality-list{display:none!important}
+
+  /* Keep all three testimonials visible in one horizontal row on phones. */
+  .reviews-section .review-grid{
+    display:grid!important;grid-template-columns:repeat(3,minmax(0,1fr))!important;
+    gap:7px!important;padding:7px 0 12px!important;align-items:stretch!important;
+  }
+  .reviews-section .review-card{
+    min-width:0!important;padding:11px 8px!important;border-radius:12px!important;
+    box-shadow:0 5px 14px rgba(22,55,86,.09)!important;
+  }
+  .reviews-section .review-card:before,.reviews-section .review-card:after{display:none!important}
+  .reviews-section .review-author{display:block!important;margin-bottom:7px!important}
+  .reviews-section .review-avatar{width:29px!important;height:29px!important;margin:0 auto 5px!important;font-size:10px!important}
+  .reviews-section .review-author strong{display:block!important;font-size:9px!important;line-height:1.2!important;overflow-wrap:anywhere}
+  .reviews-section .review-author span{display:block!important;font-size:8px!important;line-height:1.2!important}
+  .reviews-section .review-bolts{font-size:9px!important;letter-spacing:0!important;margin:4px 0!important}
+  .reviews-section .review-copy{font-size:8px!important;line-height:1.4!important;margin:5px 0!important;overflow-wrap:anywhere}
+  .reviews-section .review-footer{font-size:7px!important;line-height:1.25!important;padding-top:6px!important;margin-top:auto!important}
+}
+
+/* Landscape phones retain the mobile hierarchy; hide the decorative shower visual. */
+@media (max-width: 900px) and (orientation: landscape) and (max-height: 500px){
+  .hero-visual{display:none!important}
+  .hero-scene{min-height:0!important}
+  .hero-main{min-height:0!important}
+  .hero-copy{padding-top:16px!important;padding-bottom:16px!important}
+  .hero-logo{max-height:125px!important}
+  .hero-actions{margin-top:10px!important}
+}
+
 </style><style>
 /* Mobile-specific hero treatment: ocean-only background; desktop panorama remains unchanged. */
 @media (max-width:700px){
@@ -226,6 +424,72 @@ img{display:block;max-width:100%}
   .hero-visual{display:none!important;}
   .hero-scene:after{height:190px!important;background:linear-gradient(180deg,transparent 0%,rgba(2,18,33,.35) 100%)!important;}
 }
+
+
+/* Triple J mobile-only refinements requested Dec 10. Desktop rules are untouched. */
+@media (max-width: 760px){
+  /* Move directly from the hero into the before/after gallery. */
+  .service-ribbon{display:none!important}
+
+  /* Keep the quality feature as a compact three-part horizontal composition. */
+  .quality-band.epoxy-quality-band{
+    display:grid!important;
+    grid-template-columns:minmax(0, .82fr) minmax(0, 1.55fr) minmax(0, .82fr)!important;
+    min-height:190px!important;
+    align-items:stretch!important;
+  }
+  .quality-band.epoxy-quality-band .quality-photo{
+    display:block!important;
+    min-height:190px!important;
+    height:100%!important;
+  }
+  .quality-band.epoxy-quality-band .quality-photo img{
+    position:absolute!important;inset:0!important;width:100%!important;height:100%!important;
+    object-fit:cover!important;object-position:center!important;
+  }
+  .quality-band.epoxy-quality-band .quality-photo:after{opacity:.12}
+  .quality-band.epoxy-quality-band .quality-content{
+    display:flex!important;align-items:center!important;justify-content:center!important;
+    min-width:0!important;padding:14px 9px!important;text-align:center!important;
+  }
+  .quality-band.epoxy-quality-band .quality-copy h2{
+    font-size:clamp(17px,4.8vw,23px)!important;line-height:1.12!important;
+    margin:0 0 7px!important;
+  }
+  .quality-band.epoxy-quality-band .quality-copy p{
+    font-size:10px!important;line-height:1.45!important;margin:0!important;
+  }
+  .quality-band.epoxy-quality-band .quality-list{display:none!important}
+
+  /* Keep all three testimonials visible in one horizontal row on phones. */
+  .reviews-section .review-grid{
+    display:grid!important;grid-template-columns:repeat(3,minmax(0,1fr))!important;
+    gap:7px!important;padding:7px 0 12px!important;align-items:stretch!important;
+  }
+  .reviews-section .review-card{
+    min-width:0!important;padding:11px 8px!important;border-radius:12px!important;
+    box-shadow:0 5px 14px rgba(22,55,86,.09)!important;
+  }
+  .reviews-section .review-card:before,.reviews-section .review-card:after{display:none!important}
+  .reviews-section .review-author{display:block!important;margin-bottom:7px!important}
+  .reviews-section .review-avatar{width:29px!important;height:29px!important;margin:0 auto 5px!important;font-size:10px!important}
+  .reviews-section .review-author strong{display:block!important;font-size:9px!important;line-height:1.2!important;overflow-wrap:anywhere}
+  .reviews-section .review-author span{display:block!important;font-size:8px!important;line-height:1.2!important}
+  .reviews-section .review-bolts{font-size:9px!important;letter-spacing:0!important;margin:4px 0!important}
+  .reviews-section .review-copy{font-size:8px!important;line-height:1.4!important;margin:5px 0!important;overflow-wrap:anywhere}
+  .reviews-section .review-footer{font-size:7px!important;line-height:1.25!important;padding-top:6px!important;margin-top:auto!important}
+}
+
+/* Landscape phones retain the mobile hierarchy; hide the decorative shower visual. */
+@media (max-width: 900px) and (orientation: landscape) and (max-height: 500px){
+  .hero-visual{display:none!important}
+  .hero-scene{min-height:0!important}
+  .hero-main{min-height:0!important}
+  .hero-copy{padding-top:16px!important;padding-bottom:16px!important}
+  .hero-logo{max-height:125px!important}
+  .hero-actions{margin-top:10px!important}
+}
+
 </style><style>
 /* Center only the two highlighted text lines beneath the hero logo. */
 .hero-copy .tagline{
@@ -242,6 +506,72 @@ img{display:block;max-width:100%}
 /* Preserve the full white-toned Silver before-and-after comparison image. */
 .package-silver .package-photo{aspect-ratio:16/9}
 .package-silver .package-photo img{object-fit:contain}
+
+
+/* Triple J mobile-only refinements requested Dec 10. Desktop rules are untouched. */
+@media (max-width: 760px){
+  /* Move directly from the hero into the before/after gallery. */
+  .service-ribbon{display:none!important}
+
+  /* Keep the quality feature as a compact three-part horizontal composition. */
+  .quality-band.epoxy-quality-band{
+    display:grid!important;
+    grid-template-columns:minmax(0, .82fr) minmax(0, 1.55fr) minmax(0, .82fr)!important;
+    min-height:190px!important;
+    align-items:stretch!important;
+  }
+  .quality-band.epoxy-quality-band .quality-photo{
+    display:block!important;
+    min-height:190px!important;
+    height:100%!important;
+  }
+  .quality-band.epoxy-quality-band .quality-photo img{
+    position:absolute!important;inset:0!important;width:100%!important;height:100%!important;
+    object-fit:cover!important;object-position:center!important;
+  }
+  .quality-band.epoxy-quality-band .quality-photo:after{opacity:.12}
+  .quality-band.epoxy-quality-band .quality-content{
+    display:flex!important;align-items:center!important;justify-content:center!important;
+    min-width:0!important;padding:14px 9px!important;text-align:center!important;
+  }
+  .quality-band.epoxy-quality-band .quality-copy h2{
+    font-size:clamp(17px,4.8vw,23px)!important;line-height:1.12!important;
+    margin:0 0 7px!important;
+  }
+  .quality-band.epoxy-quality-band .quality-copy p{
+    font-size:10px!important;line-height:1.45!important;margin:0!important;
+  }
+  .quality-band.epoxy-quality-band .quality-list{display:none!important}
+
+  /* Keep all three testimonials visible in one horizontal row on phones. */
+  .reviews-section .review-grid{
+    display:grid!important;grid-template-columns:repeat(3,minmax(0,1fr))!important;
+    gap:7px!important;padding:7px 0 12px!important;align-items:stretch!important;
+  }
+  .reviews-section .review-card{
+    min-width:0!important;padding:11px 8px!important;border-radius:12px!important;
+    box-shadow:0 5px 14px rgba(22,55,86,.09)!important;
+  }
+  .reviews-section .review-card:before,.reviews-section .review-card:after{display:none!important}
+  .reviews-section .review-author{display:block!important;margin-bottom:7px!important}
+  .reviews-section .review-avatar{width:29px!important;height:29px!important;margin:0 auto 5px!important;font-size:10px!important}
+  .reviews-section .review-author strong{display:block!important;font-size:9px!important;line-height:1.2!important;overflow-wrap:anywhere}
+  .reviews-section .review-author span{display:block!important;font-size:8px!important;line-height:1.2!important}
+  .reviews-section .review-bolts{font-size:9px!important;letter-spacing:0!important;margin:4px 0!important}
+  .reviews-section .review-copy{font-size:8px!important;line-height:1.4!important;margin:5px 0!important;overflow-wrap:anywhere}
+  .reviews-section .review-footer{font-size:7px!important;line-height:1.25!important;padding-top:6px!important;margin-top:auto!important}
+}
+
+/* Landscape phones retain the mobile hierarchy; hide the decorative shower visual. */
+@media (max-width: 900px) and (orientation: landscape) and (max-height: 500px){
+  .hero-visual{display:none!important}
+  .hero-scene{min-height:0!important}
+  .hero-main{min-height:0!important}
+  .hero-copy{padding-top:16px!important;padding-bottom:16px!important}
+  .hero-logo{max-height:125px!important}
+  .hero-actions{margin-top:10px!important}
+}
+
 </style>
 
 <style id="triple-j-faq-reviews">
@@ -281,6 +611,72 @@ img{display:block;max-width:100%}
 .review-footer{margin-top:auto;padding-top:15px;border-top:1px solid #e3edf5;color:#5e7180;font-size:11px;font-weight:750;letter-spacing:.07em;text-transform:uppercase}
 @media(max-width:980px){.review-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:26px}}
 @media(max-width:760px){.faq-section{padding:56px 0 60px}.faq-item summary{padding:17px 48px 17px 15px;font-size:14px}.faq-answer{padding:0 15px 17px}.reviews-section{padding:52px 0 60px}.review-grid{grid-template-columns:1fr;gap:26px;padding:8px 8px 16px}.review-card{padding:25px 22px}.reviews-section h2{margin-bottom:26px}}
+
+
+/* Triple J mobile-only refinements requested Dec 10. Desktop rules are untouched. */
+@media (max-width: 760px){
+  /* Move directly from the hero into the before/after gallery. */
+  .service-ribbon{display:none!important}
+
+  /* Keep the quality feature as a compact three-part horizontal composition. */
+  .quality-band.epoxy-quality-band{
+    display:grid!important;
+    grid-template-columns:minmax(0, .82fr) minmax(0, 1.55fr) minmax(0, .82fr)!important;
+    min-height:190px!important;
+    align-items:stretch!important;
+  }
+  .quality-band.epoxy-quality-band .quality-photo{
+    display:block!important;
+    min-height:190px!important;
+    height:100%!important;
+  }
+  .quality-band.epoxy-quality-band .quality-photo img{
+    position:absolute!important;inset:0!important;width:100%!important;height:100%!important;
+    object-fit:cover!important;object-position:center!important;
+  }
+  .quality-band.epoxy-quality-band .quality-photo:after{opacity:.12}
+  .quality-band.epoxy-quality-band .quality-content{
+    display:flex!important;align-items:center!important;justify-content:center!important;
+    min-width:0!important;padding:14px 9px!important;text-align:center!important;
+  }
+  .quality-band.epoxy-quality-band .quality-copy h2{
+    font-size:clamp(17px,4.8vw,23px)!important;line-height:1.12!important;
+    margin:0 0 7px!important;
+  }
+  .quality-band.epoxy-quality-band .quality-copy p{
+    font-size:10px!important;line-height:1.45!important;margin:0!important;
+  }
+  .quality-band.epoxy-quality-band .quality-list{display:none!important}
+
+  /* Keep all three testimonials visible in one horizontal row on phones. */
+  .reviews-section .review-grid{
+    display:grid!important;grid-template-columns:repeat(3,minmax(0,1fr))!important;
+    gap:7px!important;padding:7px 0 12px!important;align-items:stretch!important;
+  }
+  .reviews-section .review-card{
+    min-width:0!important;padding:11px 8px!important;border-radius:12px!important;
+    box-shadow:0 5px 14px rgba(22,55,86,.09)!important;
+  }
+  .reviews-section .review-card:before,.reviews-section .review-card:after{display:none!important}
+  .reviews-section .review-author{display:block!important;margin-bottom:7px!important}
+  .reviews-section .review-avatar{width:29px!important;height:29px!important;margin:0 auto 5px!important;font-size:10px!important}
+  .reviews-section .review-author strong{display:block!important;font-size:9px!important;line-height:1.2!important;overflow-wrap:anywhere}
+  .reviews-section .review-author span{display:block!important;font-size:8px!important;line-height:1.2!important}
+  .reviews-section .review-bolts{font-size:9px!important;letter-spacing:0!important;margin:4px 0!important}
+  .reviews-section .review-copy{font-size:8px!important;line-height:1.4!important;margin:5px 0!important;overflow-wrap:anywhere}
+  .reviews-section .review-footer{font-size:7px!important;line-height:1.25!important;padding-top:6px!important;margin-top:auto!important}
+}
+
+/* Landscape phones retain the mobile hierarchy; hide the decorative shower visual. */
+@media (max-width: 900px) and (orientation: landscape) and (max-height: 500px){
+  .hero-visual{display:none!important}
+  .hero-scene{min-height:0!important}
+  .hero-main{min-height:0!important}
+  .hero-copy{padding-top:16px!important;padding-bottom:16px!important}
+  .hero-logo{max-height:125px!important}
+  .hero-actions{margin-top:10px!important}
+}
+
 </style>
 
 </head>
@@ -564,6 +960,72 @@ estimateForm.addEventListener('submit', async (event) => {
  .comparison{aspect-ratio:1.5!important;width:100%;}
  .result-caption{padding:8px 0 0;font-size:12px}
 }
+
+
+/* Triple J mobile-only refinements requested Dec 10. Desktop rules are untouched. */
+@media (max-width: 760px){
+  /* Move directly from the hero into the before/after gallery. */
+  .service-ribbon{display:none!important}
+
+  /* Keep the quality feature as a compact three-part horizontal composition. */
+  .quality-band.epoxy-quality-band{
+    display:grid!important;
+    grid-template-columns:minmax(0, .82fr) minmax(0, 1.55fr) minmax(0, .82fr)!important;
+    min-height:190px!important;
+    align-items:stretch!important;
+  }
+  .quality-band.epoxy-quality-band .quality-photo{
+    display:block!important;
+    min-height:190px!important;
+    height:100%!important;
+  }
+  .quality-band.epoxy-quality-band .quality-photo img{
+    position:absolute!important;inset:0!important;width:100%!important;height:100%!important;
+    object-fit:cover!important;object-position:center!important;
+  }
+  .quality-band.epoxy-quality-band .quality-photo:after{opacity:.12}
+  .quality-band.epoxy-quality-band .quality-content{
+    display:flex!important;align-items:center!important;justify-content:center!important;
+    min-width:0!important;padding:14px 9px!important;text-align:center!important;
+  }
+  .quality-band.epoxy-quality-band .quality-copy h2{
+    font-size:clamp(17px,4.8vw,23px)!important;line-height:1.12!important;
+    margin:0 0 7px!important;
+  }
+  .quality-band.epoxy-quality-band .quality-copy p{
+    font-size:10px!important;line-height:1.45!important;margin:0!important;
+  }
+  .quality-band.epoxy-quality-band .quality-list{display:none!important}
+
+  /* Keep all three testimonials visible in one horizontal row on phones. */
+  .reviews-section .review-grid{
+    display:grid!important;grid-template-columns:repeat(3,minmax(0,1fr))!important;
+    gap:7px!important;padding:7px 0 12px!important;align-items:stretch!important;
+  }
+  .reviews-section .review-card{
+    min-width:0!important;padding:11px 8px!important;border-radius:12px!important;
+    box-shadow:0 5px 14px rgba(22,55,86,.09)!important;
+  }
+  .reviews-section .review-card:before,.reviews-section .review-card:after{display:none!important}
+  .reviews-section .review-author{display:block!important;margin-bottom:7px!important}
+  .reviews-section .review-avatar{width:29px!important;height:29px!important;margin:0 auto 5px!important;font-size:10px!important}
+  .reviews-section .review-author strong{display:block!important;font-size:9px!important;line-height:1.2!important;overflow-wrap:anywhere}
+  .reviews-section .review-author span{display:block!important;font-size:8px!important;line-height:1.2!important}
+  .reviews-section .review-bolts{font-size:9px!important;letter-spacing:0!important;margin:4px 0!important}
+  .reviews-section .review-copy{font-size:8px!important;line-height:1.4!important;margin:5px 0!important;overflow-wrap:anywhere}
+  .reviews-section .review-footer{font-size:7px!important;line-height:1.25!important;padding-top:6px!important;margin-top:auto!important}
+}
+
+/* Landscape phones retain the mobile hierarchy; hide the decorative shower visual. */
+@media (max-width: 900px) and (orientation: landscape) and (max-height: 500px){
+  .hero-visual{display:none!important}
+  .hero-scene{min-height:0!important}
+  .hero-main{min-height:0!important}
+  .hero-copy{padding-top:16px!important;padding-bottom:16px!important}
+  .hero-logo{max-height:125px!important}
+  .hero-actions{margin-top:10px!important}
+}
+
 </style>
 
 
@@ -599,6 +1061,72 @@ estimateForm.addEventListener('submit', async (event) => {
 .epoxy-product-photo span{position:absolute;bottom:16px;right:22px;padding:5px 9px;border-radius:3px;background:#061b2ad9;color:#d8effb;font-size:8px;font-weight:800;letter-spacing:.14em}
 @media(max-width:920px){.quality-band.epoxy-quality-band{grid-template-columns:25% 50% 25%}.quality-band.epoxy-quality-band .quality-content{padding:20px 15px 18px 5px}.epoxy-benefits{gap:8px 10px}.epoxy-benefits span{font-size:9px}.epoxy-product-photo{padding-right:10px}}
 @media(max-width:700px){.quality-band.epoxy-quality-band{grid-template-columns:1fr}.quality-band.epoxy-quality-band .quality-photo{min-height:165px}.quality-band.epoxy-quality-band .quality-photo:after{background:linear-gradient(0deg,#061b2a44,transparent 65%)}.quality-band.epoxy-quality-band .quality-content{padding:24px 5%}.epoxy-benefits{grid-template-columns:1fr 1fr;gap:12px}.epoxy-benefits b{font-size:11px}.epoxy-benefits span{font-size:10px}.epoxy-product-photo{min-height:210px;padding:12px 5% 22px}.epoxy-product-photo img{max-height:230px;width:100%}.epoxy-product-photo span{bottom:10px;right:7%}}
+
+
+/* Triple J mobile-only refinements requested Dec 10. Desktop rules are untouched. */
+@media (max-width: 760px){
+  /* Move directly from the hero into the before/after gallery. */
+  .service-ribbon{display:none!important}
+
+  /* Keep the quality feature as a compact three-part horizontal composition. */
+  .quality-band.epoxy-quality-band{
+    display:grid!important;
+    grid-template-columns:minmax(0, .82fr) minmax(0, 1.55fr) minmax(0, .82fr)!important;
+    min-height:190px!important;
+    align-items:stretch!important;
+  }
+  .quality-band.epoxy-quality-band .quality-photo{
+    display:block!important;
+    min-height:190px!important;
+    height:100%!important;
+  }
+  .quality-band.epoxy-quality-band .quality-photo img{
+    position:absolute!important;inset:0!important;width:100%!important;height:100%!important;
+    object-fit:cover!important;object-position:center!important;
+  }
+  .quality-band.epoxy-quality-band .quality-photo:after{opacity:.12}
+  .quality-band.epoxy-quality-band .quality-content{
+    display:flex!important;align-items:center!important;justify-content:center!important;
+    min-width:0!important;padding:14px 9px!important;text-align:center!important;
+  }
+  .quality-band.epoxy-quality-band .quality-copy h2{
+    font-size:clamp(17px,4.8vw,23px)!important;line-height:1.12!important;
+    margin:0 0 7px!important;
+  }
+  .quality-band.epoxy-quality-band .quality-copy p{
+    font-size:10px!important;line-height:1.45!important;margin:0!important;
+  }
+  .quality-band.epoxy-quality-band .quality-list{display:none!important}
+
+  /* Keep all three testimonials visible in one horizontal row on phones. */
+  .reviews-section .review-grid{
+    display:grid!important;grid-template-columns:repeat(3,minmax(0,1fr))!important;
+    gap:7px!important;padding:7px 0 12px!important;align-items:stretch!important;
+  }
+  .reviews-section .review-card{
+    min-width:0!important;padding:11px 8px!important;border-radius:12px!important;
+    box-shadow:0 5px 14px rgba(22,55,86,.09)!important;
+  }
+  .reviews-section .review-card:before,.reviews-section .review-card:after{display:none!important}
+  .reviews-section .review-author{display:block!important;margin-bottom:7px!important}
+  .reviews-section .review-avatar{width:29px!important;height:29px!important;margin:0 auto 5px!important;font-size:10px!important}
+  .reviews-section .review-author strong{display:block!important;font-size:9px!important;line-height:1.2!important;overflow-wrap:anywhere}
+  .reviews-section .review-author span{display:block!important;font-size:8px!important;line-height:1.2!important}
+  .reviews-section .review-bolts{font-size:9px!important;letter-spacing:0!important;margin:4px 0!important}
+  .reviews-section .review-copy{font-size:8px!important;line-height:1.4!important;margin:5px 0!important;overflow-wrap:anywhere}
+  .reviews-section .review-footer{font-size:7px!important;line-height:1.25!important;padding-top:6px!important;margin-top:auto!important}
+}
+
+/* Landscape phones retain the mobile hierarchy; hide the decorative shower visual. */
+@media (max-width: 900px) and (orientation: landscape) and (max-height: 500px){
+  .hero-visual{display:none!important}
+  .hero-scene{min-height:0!important}
+  .hero-main{min-height:0!important}
+  .hero-copy{padding-top:16px!important;padding-bottom:16px!important}
+  .hero-logo{max-height:125px!important}
+  .hero-actions{margin-top:10px!important}
+}
+
 </style>
 
 <style id="triple-j-epoxy-copy-cleanup">
@@ -618,6 +1146,72 @@ estimateForm.addEventListener('submit', async (event) => {
 @media(max-width:700px){
  .epoxy-quality-band .epoxy-benefits.epoxy-points{grid-template-columns:1fr;gap:9px}
 }
+
+
+/* Triple J mobile-only refinements requested Dec 10. Desktop rules are untouched. */
+@media (max-width: 760px){
+  /* Move directly from the hero into the before/after gallery. */
+  .service-ribbon{display:none!important}
+
+  /* Keep the quality feature as a compact three-part horizontal composition. */
+  .quality-band.epoxy-quality-band{
+    display:grid!important;
+    grid-template-columns:minmax(0, .82fr) minmax(0, 1.55fr) minmax(0, .82fr)!important;
+    min-height:190px!important;
+    align-items:stretch!important;
+  }
+  .quality-band.epoxy-quality-band .quality-photo{
+    display:block!important;
+    min-height:190px!important;
+    height:100%!important;
+  }
+  .quality-band.epoxy-quality-band .quality-photo img{
+    position:absolute!important;inset:0!important;width:100%!important;height:100%!important;
+    object-fit:cover!important;object-position:center!important;
+  }
+  .quality-band.epoxy-quality-band .quality-photo:after{opacity:.12}
+  .quality-band.epoxy-quality-band .quality-content{
+    display:flex!important;align-items:center!important;justify-content:center!important;
+    min-width:0!important;padding:14px 9px!important;text-align:center!important;
+  }
+  .quality-band.epoxy-quality-band .quality-copy h2{
+    font-size:clamp(17px,4.8vw,23px)!important;line-height:1.12!important;
+    margin:0 0 7px!important;
+  }
+  .quality-band.epoxy-quality-band .quality-copy p{
+    font-size:10px!important;line-height:1.45!important;margin:0!important;
+  }
+  .quality-band.epoxy-quality-band .quality-list{display:none!important}
+
+  /* Keep all three testimonials visible in one horizontal row on phones. */
+  .reviews-section .review-grid{
+    display:grid!important;grid-template-columns:repeat(3,minmax(0,1fr))!important;
+    gap:7px!important;padding:7px 0 12px!important;align-items:stretch!important;
+  }
+  .reviews-section .review-card{
+    min-width:0!important;padding:11px 8px!important;border-radius:12px!important;
+    box-shadow:0 5px 14px rgba(22,55,86,.09)!important;
+  }
+  .reviews-section .review-card:before,.reviews-section .review-card:after{display:none!important}
+  .reviews-section .review-author{display:block!important;margin-bottom:7px!important}
+  .reviews-section .review-avatar{width:29px!important;height:29px!important;margin:0 auto 5px!important;font-size:10px!important}
+  .reviews-section .review-author strong{display:block!important;font-size:9px!important;line-height:1.2!important;overflow-wrap:anywhere}
+  .reviews-section .review-author span{display:block!important;font-size:8px!important;line-height:1.2!important}
+  .reviews-section .review-bolts{font-size:9px!important;letter-spacing:0!important;margin:4px 0!important}
+  .reviews-section .review-copy{font-size:8px!important;line-height:1.4!important;margin:5px 0!important;overflow-wrap:anywhere}
+  .reviews-section .review-footer{font-size:7px!important;line-height:1.25!important;padding-top:6px!important;margin-top:auto!important}
+}
+
+/* Landscape phones retain the mobile hierarchy; hide the decorative shower visual. */
+@media (max-width: 900px) and (orientation: landscape) and (max-height: 500px){
+  .hero-visual{display:none!important}
+  .hero-scene{min-height:0!important}
+  .hero-main{min-height:0!important}
+  .hero-copy{padding-top:16px!important;padding-bottom:16px!important}
+  .hero-logo{max-height:125px!important}
+  .hero-actions{margin-top:10px!important}
+}
+
 </style>
 \n
 <style id="triple-j-contact-form-cleanup">
@@ -638,6 +1232,72 @@ estimateForm.addEventListener('submit', async (event) => {
 @media(max-width:560px){
   .form-contact-details{flex-direction:column;gap:12px}
 }
+
+
+/* Triple J mobile-only refinements requested Dec 10. Desktop rules are untouched. */
+@media (max-width: 760px){
+  /* Move directly from the hero into the before/after gallery. */
+  .service-ribbon{display:none!important}
+
+  /* Keep the quality feature as a compact three-part horizontal composition. */
+  .quality-band.epoxy-quality-band{
+    display:grid!important;
+    grid-template-columns:minmax(0, .82fr) minmax(0, 1.55fr) minmax(0, .82fr)!important;
+    min-height:190px!important;
+    align-items:stretch!important;
+  }
+  .quality-band.epoxy-quality-band .quality-photo{
+    display:block!important;
+    min-height:190px!important;
+    height:100%!important;
+  }
+  .quality-band.epoxy-quality-band .quality-photo img{
+    position:absolute!important;inset:0!important;width:100%!important;height:100%!important;
+    object-fit:cover!important;object-position:center!important;
+  }
+  .quality-band.epoxy-quality-band .quality-photo:after{opacity:.12}
+  .quality-band.epoxy-quality-band .quality-content{
+    display:flex!important;align-items:center!important;justify-content:center!important;
+    min-width:0!important;padding:14px 9px!important;text-align:center!important;
+  }
+  .quality-band.epoxy-quality-band .quality-copy h2{
+    font-size:clamp(17px,4.8vw,23px)!important;line-height:1.12!important;
+    margin:0 0 7px!important;
+  }
+  .quality-band.epoxy-quality-band .quality-copy p{
+    font-size:10px!important;line-height:1.45!important;margin:0!important;
+  }
+  .quality-band.epoxy-quality-band .quality-list{display:none!important}
+
+  /* Keep all three testimonials visible in one horizontal row on phones. */
+  .reviews-section .review-grid{
+    display:grid!important;grid-template-columns:repeat(3,minmax(0,1fr))!important;
+    gap:7px!important;padding:7px 0 12px!important;align-items:stretch!important;
+  }
+  .reviews-section .review-card{
+    min-width:0!important;padding:11px 8px!important;border-radius:12px!important;
+    box-shadow:0 5px 14px rgba(22,55,86,.09)!important;
+  }
+  .reviews-section .review-card:before,.reviews-section .review-card:after{display:none!important}
+  .reviews-section .review-author{display:block!important;margin-bottom:7px!important}
+  .reviews-section .review-avatar{width:29px!important;height:29px!important;margin:0 auto 5px!important;font-size:10px!important}
+  .reviews-section .review-author strong{display:block!important;font-size:9px!important;line-height:1.2!important;overflow-wrap:anywhere}
+  .reviews-section .review-author span{display:block!important;font-size:8px!important;line-height:1.2!important}
+  .reviews-section .review-bolts{font-size:9px!important;letter-spacing:0!important;margin:4px 0!important}
+  .reviews-section .review-copy{font-size:8px!important;line-height:1.4!important;margin:5px 0!important;overflow-wrap:anywhere}
+  .reviews-section .review-footer{font-size:7px!important;line-height:1.25!important;padding-top:6px!important;margin-top:auto!important}
+}
+
+/* Landscape phones retain the mobile hierarchy; hide the decorative shower visual. */
+@media (max-width: 900px) and (orientation: landscape) and (max-height: 500px){
+  .hero-visual{display:none!important}
+  .hero-scene{min-height:0!important}
+  .hero-main{min-height:0!important}
+  .hero-copy{padding-top:16px!important;padding-bottom:16px!important}
+  .hero-logo{max-height:125px!important}
+  .hero-actions{margin-top:10px!important}
+}
+
 </style>
 
 
@@ -654,6 +1314,72 @@ estimateForm.addEventListener('submit', async (event) => {
     background:linear-gradient(180deg,#061b2a 0%,rgba(6,27,42,.28) 18%,transparent 42%,transparent 82%,#061b2a 100%);
   }
 }
+
+
+/* Triple J mobile-only refinements requested Dec 10. Desktop rules are untouched. */
+@media (max-width: 760px){
+  /* Move directly from the hero into the before/after gallery. */
+  .service-ribbon{display:none!important}
+
+  /* Keep the quality feature as a compact three-part horizontal composition. */
+  .quality-band.epoxy-quality-band{
+    display:grid!important;
+    grid-template-columns:minmax(0, .82fr) minmax(0, 1.55fr) minmax(0, .82fr)!important;
+    min-height:190px!important;
+    align-items:stretch!important;
+  }
+  .quality-band.epoxy-quality-band .quality-photo{
+    display:block!important;
+    min-height:190px!important;
+    height:100%!important;
+  }
+  .quality-band.epoxy-quality-band .quality-photo img{
+    position:absolute!important;inset:0!important;width:100%!important;height:100%!important;
+    object-fit:cover!important;object-position:center!important;
+  }
+  .quality-band.epoxy-quality-band .quality-photo:after{opacity:.12}
+  .quality-band.epoxy-quality-band .quality-content{
+    display:flex!important;align-items:center!important;justify-content:center!important;
+    min-width:0!important;padding:14px 9px!important;text-align:center!important;
+  }
+  .quality-band.epoxy-quality-band .quality-copy h2{
+    font-size:clamp(17px,4.8vw,23px)!important;line-height:1.12!important;
+    margin:0 0 7px!important;
+  }
+  .quality-band.epoxy-quality-band .quality-copy p{
+    font-size:10px!important;line-height:1.45!important;margin:0!important;
+  }
+  .quality-band.epoxy-quality-band .quality-list{display:none!important}
+
+  /* Keep all three testimonials visible in one horizontal row on phones. */
+  .reviews-section .review-grid{
+    display:grid!important;grid-template-columns:repeat(3,minmax(0,1fr))!important;
+    gap:7px!important;padding:7px 0 12px!important;align-items:stretch!important;
+  }
+  .reviews-section .review-card{
+    min-width:0!important;padding:11px 8px!important;border-radius:12px!important;
+    box-shadow:0 5px 14px rgba(22,55,86,.09)!important;
+  }
+  .reviews-section .review-card:before,.reviews-section .review-card:after{display:none!important}
+  .reviews-section .review-author{display:block!important;margin-bottom:7px!important}
+  .reviews-section .review-avatar{width:29px!important;height:29px!important;margin:0 auto 5px!important;font-size:10px!important}
+  .reviews-section .review-author strong{display:block!important;font-size:9px!important;line-height:1.2!important;overflow-wrap:anywhere}
+  .reviews-section .review-author span{display:block!important;font-size:8px!important;line-height:1.2!important}
+  .reviews-section .review-bolts{font-size:9px!important;letter-spacing:0!important;margin:4px 0!important}
+  .reviews-section .review-copy{font-size:8px!important;line-height:1.4!important;margin:5px 0!important;overflow-wrap:anywhere}
+  .reviews-section .review-footer{font-size:7px!important;line-height:1.25!important;padding-top:6px!important;margin-top:auto!important}
+}
+
+/* Landscape phones retain the mobile hierarchy; hide the decorative shower visual. */
+@media (max-width: 900px) and (orientation: landscape) and (max-height: 500px){
+  .hero-visual{display:none!important}
+  .hero-scene{min-height:0!important}
+  .hero-main{min-height:0!important}
+  .hero-copy{padding-top:16px!important;padding-bottom:16px!important}
+  .hero-logo{max-height:125px!important}
+  .hero-actions{margin-top:10px!important}
+}
+
 </style>
 
 
@@ -700,6 +1426,72 @@ estimateForm.addEventListener('submit', async (event) => {
   .quality-band.epoxy-quality-band .epoxy-product-photo:after{background:linear-gradient(0deg,#061b2a 0%,rgba(6,27,42,.08) 30%,transparent 70%)}
   .quality-band.epoxy-quality-band .epoxy-product-photo span{right:7%;bottom:10px}
 }
+
+
+/* Triple J mobile-only refinements requested Dec 10. Desktop rules are untouched. */
+@media (max-width: 760px){
+  /* Move directly from the hero into the before/after gallery. */
+  .service-ribbon{display:none!important}
+
+  /* Keep the quality feature as a compact three-part horizontal composition. */
+  .quality-band.epoxy-quality-band{
+    display:grid!important;
+    grid-template-columns:minmax(0, .82fr) minmax(0, 1.55fr) minmax(0, .82fr)!important;
+    min-height:190px!important;
+    align-items:stretch!important;
+  }
+  .quality-band.epoxy-quality-band .quality-photo{
+    display:block!important;
+    min-height:190px!important;
+    height:100%!important;
+  }
+  .quality-band.epoxy-quality-band .quality-photo img{
+    position:absolute!important;inset:0!important;width:100%!important;height:100%!important;
+    object-fit:cover!important;object-position:center!important;
+  }
+  .quality-band.epoxy-quality-band .quality-photo:after{opacity:.12}
+  .quality-band.epoxy-quality-band .quality-content{
+    display:flex!important;align-items:center!important;justify-content:center!important;
+    min-width:0!important;padding:14px 9px!important;text-align:center!important;
+  }
+  .quality-band.epoxy-quality-band .quality-copy h2{
+    font-size:clamp(17px,4.8vw,23px)!important;line-height:1.12!important;
+    margin:0 0 7px!important;
+  }
+  .quality-band.epoxy-quality-band .quality-copy p{
+    font-size:10px!important;line-height:1.45!important;margin:0!important;
+  }
+  .quality-band.epoxy-quality-band .quality-list{display:none!important}
+
+  /* Keep all three testimonials visible in one horizontal row on phones. */
+  .reviews-section .review-grid{
+    display:grid!important;grid-template-columns:repeat(3,minmax(0,1fr))!important;
+    gap:7px!important;padding:7px 0 12px!important;align-items:stretch!important;
+  }
+  .reviews-section .review-card{
+    min-width:0!important;padding:11px 8px!important;border-radius:12px!important;
+    box-shadow:0 5px 14px rgba(22,55,86,.09)!important;
+  }
+  .reviews-section .review-card:before,.reviews-section .review-card:after{display:none!important}
+  .reviews-section .review-author{display:block!important;margin-bottom:7px!important}
+  .reviews-section .review-avatar{width:29px!important;height:29px!important;margin:0 auto 5px!important;font-size:10px!important}
+  .reviews-section .review-author strong{display:block!important;font-size:9px!important;line-height:1.2!important;overflow-wrap:anywhere}
+  .reviews-section .review-author span{display:block!important;font-size:8px!important;line-height:1.2!important}
+  .reviews-section .review-bolts{font-size:9px!important;letter-spacing:0!important;margin:4px 0!important}
+  .reviews-section .review-copy{font-size:8px!important;line-height:1.4!important;margin:5px 0!important;overflow-wrap:anywhere}
+  .reviews-section .review-footer{font-size:7px!important;line-height:1.25!important;padding-top:6px!important;margin-top:auto!important}
+}
+
+/* Landscape phones retain the mobile hierarchy; hide the decorative shower visual. */
+@media (max-width: 900px) and (orientation: landscape) and (max-height: 500px){
+  .hero-visual{display:none!important}
+  .hero-scene{min-height:0!important}
+  .hero-main{min-height:0!important}
+  .hero-copy{padding-top:16px!important;padding-bottom:16px!important}
+  .hero-logo{max-height:125px!important}
+  .hero-actions{margin-top:10px!important}
+}
+
 </style>
 
 
@@ -831,6 +1623,72 @@ estimateForm.addEventListener('submit', async (event) => {
   .reveal{animation:none!important}
   html{scroll-behavior:auto}
 }
+
+
+/* Triple J mobile-only refinements requested Dec 10. Desktop rules are untouched. */
+@media (max-width: 760px){
+  /* Move directly from the hero into the before/after gallery. */
+  .service-ribbon{display:none!important}
+
+  /* Keep the quality feature as a compact three-part horizontal composition. */
+  .quality-band.epoxy-quality-band{
+    display:grid!important;
+    grid-template-columns:minmax(0, .82fr) minmax(0, 1.55fr) minmax(0, .82fr)!important;
+    min-height:190px!important;
+    align-items:stretch!important;
+  }
+  .quality-band.epoxy-quality-band .quality-photo{
+    display:block!important;
+    min-height:190px!important;
+    height:100%!important;
+  }
+  .quality-band.epoxy-quality-band .quality-photo img{
+    position:absolute!important;inset:0!important;width:100%!important;height:100%!important;
+    object-fit:cover!important;object-position:center!important;
+  }
+  .quality-band.epoxy-quality-band .quality-photo:after{opacity:.12}
+  .quality-band.epoxy-quality-band .quality-content{
+    display:flex!important;align-items:center!important;justify-content:center!important;
+    min-width:0!important;padding:14px 9px!important;text-align:center!important;
+  }
+  .quality-band.epoxy-quality-band .quality-copy h2{
+    font-size:clamp(17px,4.8vw,23px)!important;line-height:1.12!important;
+    margin:0 0 7px!important;
+  }
+  .quality-band.epoxy-quality-band .quality-copy p{
+    font-size:10px!important;line-height:1.45!important;margin:0!important;
+  }
+  .quality-band.epoxy-quality-band .quality-list{display:none!important}
+
+  /* Keep all three testimonials visible in one horizontal row on phones. */
+  .reviews-section .review-grid{
+    display:grid!important;grid-template-columns:repeat(3,minmax(0,1fr))!important;
+    gap:7px!important;padding:7px 0 12px!important;align-items:stretch!important;
+  }
+  .reviews-section .review-card{
+    min-width:0!important;padding:11px 8px!important;border-radius:12px!important;
+    box-shadow:0 5px 14px rgba(22,55,86,.09)!important;
+  }
+  .reviews-section .review-card:before,.reviews-section .review-card:after{display:none!important}
+  .reviews-section .review-author{display:block!important;margin-bottom:7px!important}
+  .reviews-section .review-avatar{width:29px!important;height:29px!important;margin:0 auto 5px!important;font-size:10px!important}
+  .reviews-section .review-author strong{display:block!important;font-size:9px!important;line-height:1.2!important;overflow-wrap:anywhere}
+  .reviews-section .review-author span{display:block!important;font-size:8px!important;line-height:1.2!important}
+  .reviews-section .review-bolts{font-size:9px!important;letter-spacing:0!important;margin:4px 0!important}
+  .reviews-section .review-copy{font-size:8px!important;line-height:1.4!important;margin:5px 0!important;overflow-wrap:anywhere}
+  .reviews-section .review-footer{font-size:7px!important;line-height:1.25!important;padding-top:6px!important;margin-top:auto!important}
+}
+
+/* Landscape phones retain the mobile hierarchy; hide the decorative shower visual. */
+@media (max-width: 900px) and (orientation: landscape) and (max-height: 500px){
+  .hero-visual{display:none!important}
+  .hero-scene{min-height:0!important}
+  .hero-main{min-height:0!important}
+  .hero-copy{padding-top:16px!important;padding-bottom:16px!important}
+  .hero-logo{max-height:125px!important}
+  .hero-actions{margin-top:10px!important}
+}
+
 </style>
 
 </body>

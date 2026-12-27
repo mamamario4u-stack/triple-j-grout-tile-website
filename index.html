@@ -1466,7 +1466,109 @@ footer a:hover{color:#e4c77e!important}
 }
 
 </style>
-</head>
+<style>
+/* iPhone layout correction: remove conflicting legacy three-column and fixed-height rules. */
+@media screen and (max-width: 767px) {
+  html, body { max-width:100%; overflow-x:hidden; }
+  #results { padding:34px 0 24px !important; margin:0 !important; }
+  #results .result-grid { gap:18px !important; }
+  #quality.quality-band.epoxy-quality-band {
+    display:grid !important;
+    grid-template-columns:repeat(2,minmax(0,1fr)) !important;
+    grid-template-areas:
+      "copy copy"
+      "photo product" !important;
+    height:auto !important;
+    min-height:0 !important;
+    margin:0 !important;
+    padding:0 !important;
+    overflow:hidden !important;
+    align-items:stretch !important;
+  }
+  #quality .quality-content {
+    grid-area:copy !important;
+    display:flex !important;
+    position:relative !important;
+    inset:auto !important;
+    transform:none !important;
+    width:auto !important;
+    height:auto !important;
+    min-height:0 !important;
+    padding:28px 22px 25px !important;
+    overflow:visible !important;
+    text-align:center !important;
+    align-items:center !important;
+    justify-content:center !important;
+  }
+  #quality .quality-copy { width:100% !important; max-width:520px !important; margin:0 auto !important; }
+  #quality .quality-copy .eyebrow {
+    font-size:10px !important; line-height:1.45 !important;
+    letter-spacing:.15em !important; margin:0 0 9px !important;
+  }
+  #quality .quality-copy h2 {
+    font-size:clamp(25px,6.7vw,32px) !important;
+    line-height:1.12 !important; margin:0 0 14px !important;
+  }
+  #quality .epoxy-benefits, #quality .epoxy-points {
+    display:grid !important; grid-template-columns:1fr !important;
+    gap:8px !important; margin:0 auto 16px !important; padding:0 !important;
+  }
+  #quality .epoxy-benefits li, #quality .epoxy-points li,
+  #quality .epoxy-benefits li b, #quality .epoxy-points li b {
+    font-size:13px !important; line-height:1.45 !important;
+    text-align:center !important;
+  }
+  #quality .quality-copy .btn {
+    display:inline-flex !important; width:auto !important;
+    min-height:44px !important; padding:12px 22px !important;
+    margin:0 auto !important; font-size:13px !important;
+    white-space:normal !important;
+  }
+  #quality .quality-photo {
+    grid-area:photo !important; display:block !important;
+    position:relative !important; inset:auto !important;
+    width:100% !important; height:155px !important;
+    min-height:155px !important; overflow:hidden !important;
+  }
+  #quality .epoxy-product-photo {
+    grid-area:product !important; display:block !important;
+    position:relative !important; inset:auto !important;
+    width:100% !important; height:155px !important;
+    min-height:155px !important; overflow:hidden !important;
+  }
+  #quality .quality-photo img, #quality .epoxy-product-photo img {
+    position:absolute !important; inset:0 !important;
+    display:block !important; width:100% !important;
+    height:100% !important; min-height:0 !important;
+    max-height:none !important; object-fit:cover !important;
+    transform:none !important;
+  }
+  #quality .epoxy-product-photo span {
+    font-size:8px !important; line-height:1.25 !important;
+    bottom:7px !important; left:7px !important; right:7px !important;
+  }
+  #packages { padding:38px 0 42px !important; margin:0 !important; }
+  #packages .section-head { margin:0 auto 22px !important; padding:0 8px !important; }
+  #packages .section-head .eyebrow { font-size:10px !important; letter-spacing:.14em !important; }
+  #packages .section-head h2 {
+    font-size:clamp(31px,8vw,39px) !important;
+    line-height:1.08 !important; margin:9px 0 10px !important;
+  }
+  #packages .section-head p { font-size:14px !important; line-height:1.55 !important; }
+  #packages .package-grid {
+    display:grid !important; grid-template-columns:minmax(0,1fr) !important;
+    gap:16px !important; width:100% !important; max-width:560px !important;
+    margin:0 auto !important;
+  }
+  #packages .package {
+    width:100% !important; min-width:0 !important;
+    padding:22px 18px !important; border-radius:16px !important;
+    overflow:visible !important;
+  }
+  #packages .package h3 { font-size:clamp(22px,6vw,28px) !important; line-height:1.15 !important; }
+  #packages .package p, #packages .package li { font-size:14px !important; line-height:1.55 !important; }
+}
+</style></head>
 <body>
 <header class="site-header">
 <div class="wrap nav">

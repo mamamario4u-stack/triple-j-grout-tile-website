@@ -1568,7 +1568,51 @@ footer a:hover{color:#e4c77e!important}
   #packages .package h3 { font-size:clamp(22px,6vw,28px) !important; line-height:1.15 !important; }
   #packages .package p, #packages .package li { font-size:14px !important; line-height:1.55 !important; }
 }
-</style></head>
+</style>
+<style id="triple-j-owner-photo-gap-fix">
+/* Remove the empty gray area beneath the owner portrait on iPhone/tablet widths. */
+@media screen and (max-width: 900px) {
+  .owner-about-inner {
+    grid-template-columns: minmax(0, 1fr) !important;
+    width: min(100%, 560px) !important;
+    gap: 24px !important;
+  }
+  .owner-about-photo {
+    width: 100% !important;
+    max-width: 560px !important;
+    height: auto !important;
+    aspect-ratio: auto !important;
+    background: transparent !important;
+    overflow: hidden !important;
+    border-radius: 18px !important;
+    box-shadow: 0 12px 32px rgba(20,35,48,.12) !important;
+  }
+  .owner-about-photo img {
+    display: block !important;
+    width: 100% !important;
+    height: auto !important;
+    max-height: none !important;
+    aspect-ratio: 4 / 5 !important;
+    object-fit: cover !important;
+    object-position: center 30% !important;
+    border-radius: 18px !important;
+    margin: 0 !important;
+  }
+}
+@media screen and (max-width: 600px) {
+  .owner-about-photo {
+    width: 100% !important;
+    max-width: 100% !important;
+    border-radius: 16px !important;
+  }
+  .owner-about-photo img {
+    aspect-ratio: 4 / 5 !important;
+    border-radius: 16px !important;
+  }
+}
+</style>
+
+</head>
 <body>
 <header class="site-header">
 <div class="wrap nav">

@@ -938,6 +938,152 @@ img{display:block;max-width:100%}
 }
 </style>
 
+<style>
+/* FULL-BLEED, CENTERED BRAND HERO — consistent desktop and mobile composition */
+.hero-scene-redesigned{
+  width:100%!important;
+  min-height:calc(100svh - 76px)!important;
+  display:flex!important;
+  flex-direction:column!important;
+  justify-content:center!important;
+  align-items:stretch!important;
+  overflow:hidden!important;
+  background-color:#031522!important;
+  background-position:center center!important;
+  background-size:cover!important;
+  background-repeat:no-repeat!important;
+}
+.hero-main-redesigned{
+  width:100%!important;
+  max-width:none!important;
+  min-height:calc(100svh - 142px)!important;
+  margin:0!important;
+  padding:clamp(28px,4.5vh,54px) 22px clamp(28px,4vh,48px)!important;
+  display:flex!important;
+  flex-direction:column!important;
+  align-items:center!important;
+  justify-content:center!important;
+  gap:0!important;
+}
+.hero-brand-lockup{
+  width:min(100%,760px)!important;
+  max-width:760px!important;
+  display:flex!important;
+  flex-direction:column!important;
+  align-items:center!important;
+  justify-content:center!important;
+  gap:clamp(5px,1.2vh,12px)!important;
+  margin:0 auto!important;
+}
+.hero-logo-panel{width:100%!important;padding:0!important;display:flex!important;align-items:center!important;justify-content:center!important;}
+.hero-scene-redesigned .hero-logo{
+  width:min(76vw,430px)!important;
+  max-width:430px!important;
+  max-height:clamp(175px,27vh,255px)!important;
+  height:auto!important;
+  object-fit:contain!important;
+  object-position:center!important;
+  margin:0 auto!important;
+  filter:drop-shadow(0 8px 22px rgba(0,0,0,.2))!important;
+}
+.hero-heading-panel{
+  width:min(100%,560px)!important;
+  padding:clamp(8px,1.6vh,16px) 0 0!important;
+  display:flex!important;
+  flex-direction:column!important;
+  align-items:center!important;
+  justify-content:center!important;
+  text-align:center!important;
+}
+.hero-gold-kicker{
+  margin:0 0 12px!important;
+  font-size:10px!important;
+  line-height:1.3!important;
+  letter-spacing:.34em!important;
+}
+.hero-heading-panel .hero-heading-rule{width:min(78%,340px)!important;margin:0 auto 13px!important;height:1px!important;}
+.hero-heading-panel .hero-heading-rule-bottom{margin:13px auto 0!important;}
+.hero-heading-panel .hero-heading{
+  width:100%!important;
+  max-width:560px!important;
+  font-size:clamp(38px,4.3vw,56px)!important;
+  line-height:1.04!important;
+  letter-spacing:-.045em!important;
+  text-align:center!important;
+}
+.hero-heading-panel .hero-heading-line{white-space:normal!important;display:block!important;}
+.hero-actions-redesigned{
+  width:min(100%,470px)!important;
+  max-width:470px!important;
+  display:grid!important;
+  grid-template-columns:1fr 1fr!important;
+  align-items:center!important;
+  justify-content:center!important;
+  gap:11px!important;
+  margin:clamp(24px,3.5vh,36px) auto 0!important;
+}
+.hero-actions-redesigned .btn{
+  width:100%!important;
+  min-width:0!important;
+  min-height:48px!important;
+  padding:13px 14px!important;
+  font-size:12px!important;
+  white-space:nowrap!important;
+}
+.hero-actions-redesigned .hero-call-button{grid-column:1/-1!important;max-width:none!important;}
+.hero-description-redesigned{
+  width:min(100%,560px)!important;
+  max-width:560px!important;
+  margin:16px auto 0!important;
+  padding:0 8px!important;
+  text-align:center!important;
+  font-size:13px!important;
+  line-height:1.55!important;
+  color:#d7e2e9!important;
+}
+.service-ribbon-redesigned{
+  width:100%!important;
+  display:block!important;
+  padding:13px 0 16px!important;
+  background:rgba(1,13,23,.72)!important;
+  border-top:1px solid rgba(207,181,121,.32)!important;
+  backdrop-filter:blur(3px);
+}
+.ribbon-grid-redesigned{
+  width:min(1040px,92%)!important;
+  grid-template-columns:repeat(5,minmax(0,1fr))!important;
+  gap:8px!important;
+}
+.ribbon-grid-redesigned .ribbon-item{min-width:0!important;padding:3px 5px!important;}
+.ribbon-grid-redesigned .ribbon-item strong{font-size:10px!important;letter-spacing:.12em!important;}
+.ribbon-grid-redesigned .ribbon-gold-mark{width:17px!important;}
+@media(max-width:760px){
+  .hero-scene-redesigned{min-height:calc(100svh - 62px)!important;background-position:center center!important;background-size:cover!important;}
+  .hero-main-redesigned{min-height:calc(100svh - 122px)!important;padding:24px 18px 28px!important;}
+  .hero-brand-lockup{width:100%!important;gap:5px!important;}
+  .hero-scene-redesigned .hero-logo{width:min(78vw,350px)!important;max-height:clamp(155px,25vh,220px)!important;}
+  .hero-heading-panel{padding-top:7px!important;}
+  .hero-gold-kicker{font-size:9px!important;letter-spacing:.31em!important;margin-bottom:10px!important;}
+  .hero-heading-panel .hero-heading-rule{width:min(76%,285px)!important;margin-bottom:11px!important;}
+  .hero-heading-panel .hero-heading-rule-bottom{margin-top:11px!important;}
+  .hero-heading-panel .hero-heading{font-size:clamp(34px,8vw,45px)!important;line-height:1.05!important;}
+  .hero-actions-redesigned{width:min(100%,430px)!important;grid-template-columns:1fr 1fr!important;gap:9px!important;margin-top:22px!important;}
+  .hero-actions-redesigned .btn{min-height:45px!important;padding:11px 8px!important;font-size:10px!important;}
+  .hero-actions-redesigned .hero-call-button{grid-column:1/-1!important;}
+  .hero-description-redesigned{max-width:440px!important;font-size:11px!important;line-height:1.5!important;margin-top:13px!important;}
+  .service-ribbon-redesigned{display:block!important;padding:11px 0 13px!important;}
+  .ribbon-grid-redesigned{width:96%!important;grid-template-columns:repeat(5,minmax(0,1fr))!important;gap:2px!important;}
+  .ribbon-grid-redesigned .ribbon-item{padding:2px 1px!important;}
+  .ribbon-grid-redesigned .ribbon-item strong{font-size:7px!important;letter-spacing:.06em!important;}
+  .ribbon-grid-redesigned .ribbon-gold-mark{width:12px!important;}
+}
+@media(max-width:360px){
+  .hero-actions-redesigned{grid-template-columns:1fr!important;max-width:300px!important;}
+  .hero-actions-redesigned .hero-call-button{grid-column:auto!important;}
+  .hero-heading-panel .hero-heading{font-size:33px!important;}
+}
+
+</style>
 </head>
 <body>
 <header class="site-header">

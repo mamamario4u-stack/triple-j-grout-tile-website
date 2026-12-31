@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Shower Regrouting & Tile and Grout Restoration in Charlotte, NC | Triple J</title>
-<meta name="description" content="Triple J Grout & Tile provides shower regrouting, grout cleaning and sealing, shower restoration and tile repair in Charlotte, NC. Request a free estimate.">
+<title>Grout & Tile Restoration in Charlotte, NC | Triple J Grout & Tile</title>
+<meta name="description" content="Triple J Grout & Tile provides grout regrouting, skim coating, cleaning and sealing for showers, tile floors, backsplashes and tiled countertops in Charlotte, NC. Request a free estimate.">
 <meta name="theme-color" content="#0b2745">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -20,11 +20,9 @@ button{font:inherit}
 .site-nav.scrolled{background:rgba(7,27,49,.96);box-shadow:0 8px 26px rgba(0,0,0,.18);backdrop-filter:blur(12px)}
 .site-nav.nav-hidden{transform:translateY(-105%)}
 .nav-inner{height:100%;max-width:1360px;margin:auto;padding:0 34px;display:flex;align-items:center;gap:30px}
-.brand{display:flex;align-items:center;gap:12px;min-width:280px;color:white}
-.brand-mark{width:66px;height:58px;display:grid;place-items:center;overflow:hidden;background:#081f39;border:1px solid rgba(229,206,103,.72);border-radius:9px;box-shadow:0 4px 16px rgba(0,0,0,.2);flex:none}
-.brand-mark img{width:100%;height:100%;object-fit:contain;display:block}
-.brand-name{font-size:16px;line-height:1.12;font-weight:700;letter-spacing:.055em;text-transform:uppercase;white-space:nowrap}
-.brand-name small{display:block;font-size:9px;letter-spacing:.22em;color:#e8d88f;margin-top:5px}
+.brand{display:flex;align-items:center;gap:9px;min-width:300px;color:white}
+.brand-wordmark{width:190px;height:59px;object-fit:contain;object-position:left center;display:block;flex:none}
+.brand-fish{width:49px;height:59px;object-fit:contain;display:block;flex:none;filter:drop-shadow(0 2px 5px rgba(0,0,0,.28))}
 .nav-links{display:flex;align-items:stretch;justify-content:center;gap:4px;flex:1;height:100%}
 .nav-group{position:relative;display:flex;align-items:center}
 .nav-trigger{height:100%;display:flex;align-items:center;gap:10px;padding:0 13px;border:0;background:transparent;color:#fff;font-size:14px;font-weight:600;white-space:nowrap;cursor:pointer;position:relative}
@@ -56,12 +54,19 @@ button{font:inherit}
 .eyebrow{font-size:12px;letter-spacing:2.1px;font-weight:700;text-transform:uppercase;color:#f0df9b;margin:0 0 18px}
 h1{font:600 clamp(43px,4.15vw,64px)/1.12 "Playfair Display",Georgia,serif;max-width:770px;margin:0 0 22px;letter-spacing:-1.15px}
 .intro{font-size:17px;line-height:1.7;max-width:680px;color:rgba(255,255,255,.91);margin:0 0 30px}
-.trust{display:flex;flex-wrap:wrap;gap:17px 23px;max-width:780px}
+.trust{display:flex;flex-wrap:wrap;gap:17px 23px;max-width:780px}.brand-credit{flex-basis:100%;font-size:9px;color:rgba(255,255,255,.56);margin-top:-8px}
+
+.trust-link{color:inherit;text-decoration:none;transition:opacity .18s ease,transform .18s ease}.trust-link:hover{opacity:.86;transform:translateY(-1px)}.trust-secondary{margin-top:2px;flex-basis:calc(50% - 12px)}.trust-icon{width:34px;height:34px;display:inline-flex;align-items:center;justify-content:center;flex:0 0 34px}.trust-icon svg{width:31px;height:31px}.google-g{font-size:35px;font-weight:700;line-height:1;background:conic-gradient(from -45deg,#4285f4 0 25%,#34a853 25% 50%,#fbbc05 50% 68%,#ea4335 68% 82%,#4285f4 82%);background-clip:text;-webkit-background-clip:text;color:transparent}
 .trust-item{display:flex;align-items:center;gap:8px;font-size:12px;font-weight:600;color:#fff;white-space:nowrap}
-.trust-icon{width:19px;height:19px;display:inline-grid;place-items:center;color:var(--gold);flex:none}
-.google-g{font-family:Arial,sans-serif;font-size:21px;font-weight:700;color:#4285f4}
+.trust-icon{width:38px;height:38px;display:inline-grid;place-items:center;color:var(--gold);flex:none}
+.trust-icon svg{width:35px;height:35px;display:block}
+.google-g{width:39px;height:39px;display:inline-flex;align-items:center;justify-content:center;flex:none}.google-g svg{width:37px;height:37px;display:block}
 .stars{color:#f2c94c;letter-spacing:1px;font-size:14px}
-.thumb-icon{background:#168bd2;color:white;border-radius:50%;width:18px;height:18px;font-size:12px;font-weight:700;display:grid;place-items:center}
+.thumb-icon{width:39px;height:39px;display:grid;place-items:center;flex:none}
+.thumb-icon svg{width:38px;height:38px;display:block}
+.trust-copy{display:inline-flex;align-items:center;gap:7px;white-space:nowrap}
+.trust-copy .stars{display:inline-block;white-space:nowrap;letter-spacing:1px}
+@media(max-width:480px){.trust-copy{gap:5px;white-space:normal}.trust-item{gap:7px}}
 .quote{background:#fff;color:var(--ink);padding:28px 26px 23px;border-radius:13px;box-shadow:0 18px 55px rgba(0,0,0,.3);max-width:470px;width:100%;justify-self:end}
 .quote-kicker{color:#9b842d;font-size:11px;font-weight:700;letter-spacing:1.7px;margin:0 0 8px;text-transform:uppercase}
 .quote h2{font:600 27px/1.2 "Playfair Display",Georgia,serif;margin:0 0 19px}
@@ -82,10 +87,16 @@ h1{font:600 clamp(43px,4.15vw,64px)/1.12 "Playfair Display",Georgia,serif;max-wi
 .mini-card div{padding:19px}.mini-card h3{font:600 21px "Playfair Display";margin:0 0 7px}.mini-card p{font-size:13px;margin:0;color:var(--muted)}
 footer{background:var(--navy-deep);color:#fff;padding:30px 24px;text-align:center;font-size:13px}
 footer a{text-decoration:underline;text-underline-offset:3px}
-@media(max-width:1120px){.nav-inner{gap:15px;padding:0 22px}.brand{min-width:215px}.brand-name{font-size:14px}.brand-mark{width:56px;height:51px}.nav-trigger{padding:0 9px;font-size:13px}.nav-trigger:after{left:9px;right:9px}.nav-actions{gap:7px}.btn{padding:12px 13px}.hero-inner{gap:36px;grid-template-columns:minmax(0,1fr) 390px}}
-@media(max-width:900px){.site-nav{height:76px}.nav-inner{padding:0 18px;justify-content:space-between}.brand{min-width:0}.brand-name{font-size:13px}.brand-name small{font-size:8px}.nav-links{display:none;position:absolute;top:76px;left:12px;right:12px;height:auto;background:rgba(7,27,49,.98);border:1px solid rgba(255,255,255,.12);border-radius:10px;padding:8px 14px 14px;flex-direction:column;align-items:stretch;gap:0;box-shadow:0 18px 36px rgba(0,0,0,.28)}.nav-links.mobile-open{display:flex}.nav-group{display:block}.nav-trigger{height:auto;width:100%;justify-content:space-between;padding:15px 8px;border-bottom:1px solid #ffffff20}.nav-trigger:after{display:none}.dropdown{position:static;width:100%!important;max-width:none;transform:none;display:none;opacity:1;visibility:visible;pointer-events:auto;box-shadow:none;border-radius:7px;padding:8px;background:#fff}.nav-group.open .dropdown{display:block;transform:none}.dropdown-grid{grid-template-columns:1fr}.dropdown a{padding:9px}.dropdown span{font-size:11px}.mobile-toggle{display:block}.nav-actions .btn-outline{display:none}.hero{min-height:auto}.hero-inner{padding:128px 22px 56px;display:flex;flex-direction:column;align-items:stretch;gap:34px}.hero-copy{max-width:760px}.hero h1{font-size:clamp(39px,8vw,56px)}.quote{justify-self:auto;max-width:none}.mini-grid{grid-template-columns:1fr;max-width:540px}.below{padding:58px 20px}.trust{gap:13px 18px}}
-@media(max-width:480px){.brand-mark{width:48px;height:46px}.brand{gap:8px}.brand-name{font-size:11px}.brand-name small{font-size:7px;letter-spacing:.16em}.nav-actions .btn-gold{padding:11px 12px;font-size:11px}.phone-icon{width:34px;height:34px}.hero-inner{padding-top:115px}.hero h1{font-size:39px}.intro{font-size:15px}.quote{padding:23px 17px}.quote h2{font-size:24px}.choice{font-size:11px;padding:9px 7px;min-height:48px}.trust-item{font-size:11px;white-space:normal}}
+@media(max-width:1120px){.nav-inner{gap:15px;padding:0 22px}.brand{min-width:215px}.brand-wordmark{width:145px;height:48px}.brand-fish{width:39px;height:49px}.nav-trigger{padding:0 9px;font-size:13px}.nav-trigger:after{left:9px;right:9px}.nav-actions{gap:7px}.btn{padding:12px 13px}.hero-inner{gap:36px;grid-template-columns:minmax(0,1fr) 390px}}
+@media(max-width:900px){.site-nav{height:76px}.nav-inner{padding:0 18px;justify-content:space-between}.brand{min-width:0}.brand-wordmark{width:145px;height:48px}.brand-fish{width:39px;height:49px}.nav-links{display:none;position:absolute;top:76px;left:12px;right:12px;height:auto;background:rgba(7,27,49,.98);border:1px solid rgba(255,255,255,.12);border-radius:10px;padding:8px 14px 14px;flex-direction:column;align-items:stretch;gap:0;box-shadow:0 18px 36px rgba(0,0,0,.28)}.nav-links.mobile-open{display:flex}.nav-group{display:block}.nav-trigger{height:auto;width:100%;justify-content:space-between;padding:15px 8px;border-bottom:1px solid #ffffff20}.nav-trigger:after{display:none}.dropdown{position:static;width:100%!important;max-width:none;transform:none;display:none;opacity:1;visibility:visible;pointer-events:auto;box-shadow:none;border-radius:7px;padding:8px;background:#fff}.nav-group.open .dropdown{display:block;transform:none}.dropdown-grid{grid-template-columns:1fr}.dropdown a{padding:9px}.dropdown span{font-size:11px}.mobile-toggle{display:block}.nav-actions .btn-outline{display:none}.hero{min-height:auto}.hero-inner{padding:128px 22px 56px;display:flex;flex-direction:column;align-items:stretch;gap:34px}.hero-copy{max-width:760px}.hero h1{font-size:clamp(39px,8vw,56px)}.quote{justify-self:auto;max-width:none}.mini-grid{grid-template-columns:1fr;max-width:540px}.below{padding:58px 20px}.trust{gap:13px 18px}}
+@media(max-width:480px){.brand-wordmark{width:118px;height:43px}.brand-fish{width:33px;height:44px}.brand{gap:5px}.nav-actions .btn-gold{padding:11px 12px;font-size:11px}.phone-icon{width:34px;height:34px}.hero-inner{padding-top:115px}.hero h1{font-size:39px}.intro{font-size:15px}.quote{padding:23px 17px}.quote h2{font-size:24px}.choice{font-size:11px;padding:9px 7px;min-height:48px}.trust-item{font-size:11px;white-space:normal}}
 @media(prefers-reduced-motion:reduce){*,*:before,*:after{scroll-behavior:auto!important;transition:none!important}}
+
+.service-details{max-width:920px;margin:34px auto 0;text-align:left;background:#fff;border:1px solid #e8e2d8;border-radius:14px;padding:26px 30px;color:#26384a;box-shadow:0 10px 28px rgba(15,30,45,.06)}
+.service-details h3{font-family:Georgia,serif;font-size:27px;margin:0 0 14px;color:#13283c}
+.service-details ul{padding-left:21px;margin:0;display:grid;gap:10px;line-height:1.6}
+.service-details p{font-size:13px;color:#68717a;margin:17px 0 0;line-height:1.6}
+@media(max-width:600px){.service-details{padding:20px 18px}.service-details h3{font-size:23px}.brand{gap:7px}.brand-fish{width:38px;height:45px}.brand-wordmark{width:132px;height:45px}}
 </style>
 </head>
 <body>
@@ -95,21 +106,24 @@ footer a{text-decoration:underline;text-underline-offset:3px}
   <nav class="site-nav" id="siteNav" aria-label="Main navigation">
     <div class="nav-inner">
       <a class="brand" href="#top" aria-label="Triple J Grout and Tile home">
-        <span class="brand-mark"><img src="./assets/triple-j-logo.png" alt="Triple J fish and cross logo"></span>
-        <span class="brand-name">Triple J Grout & Tile<small>CHARLOTTE, NORTH CAROLINA</small></span>
+        <img class="brand-fish" src="./assets/triple-j-fish-mark.png" alt="Triple J leaping fish emblem">
+        <img class="brand-wordmark" src="./assets/triple-j-header-wordmark.png" alt="Triple J Grout & Tile LLC">
       </a>
       <div class="nav-links" id="navLinks">
         <div class="nav-group">
           <button class="nav-trigger" aria-expanded="false">Services <span class="chevron"></span></button>
           <div class="dropdown"><div class="dropdown-grid">
-            <a href="#services"><strong>Shower Regrouting</strong><span>Remove failing grout and renew shower joints</span></a>
-            <a href="#services"><strong>Grout Cleaning & Sealing</strong><span>Deep clean and protect suitable grout</span></a>
-            <a href="#services"><strong>Tile Floor Regrouting</strong><span>Fresh grout for tile floors and living spaces</span></a>
-            <a href="#services"><strong>Shower Restoration</strong><span>Clean, regrout, seal and recaulk as needed</span></a>
-            <a href="#services"><strong>Tile Repair & Replacement</strong><span>Address damaged or loose tiles</span></a>
-            <a href="#services"><strong>Backsplash Restoration</strong><span>Refresh kitchen and bathroom backsplash grout</span></a>
-            <a href="#services"><strong>All Grout & Tile Services</strong><span>Explore the full range of restoration services</span></a>
-            <a href="#estimate"><strong>Instant Quote</strong><span>Tell us what needs attention</span></a>
+            <a href="#services"><strong>Regrouting</strong><span>Remove deteriorated grout and install a fresh, compatible grout.</span></a>
+            <a href="#services"><strong>Grout Skim Coating</strong><span>After cleaning and preparation, apply a fresh layer over existing grout where suitable.</span></a>
+            <a href="#services"><strong>Grout Cleaning</strong><span>Deep-clean grout to lift embedded soil and refresh its appearance.</span></a>
+            <a href="#services"><strong>Grout Sealing</strong><span>Seal compatible grout with an appropriate product when required.</span></a>
+            <a href="#services"><strong>Tile Repair & Replacement</strong><span>Repair or replace damaged or loose tiles where feasible.</span></a>
+            <a href="#services"><strong>Showers & Bathroom Tile</strong><span>Regrouting, cleaning, skim coating and restoration.</span></a>
+            <a href="#services"><strong>Tile Floors</strong><span>Refresh grout and tile across kitchens, entries and living spaces.</span></a>
+            <a href="#services"><strong>Backsplashes & Countertops</strong><span>Restore grout on tiled kitchen and bathroom surfaces.</span></a>
+            <a href="#services"><strong>Outdoor Tile & Grout</strong><span>Exterior tiled areas assessed case by case.</span></a>
+            <a href="#services"><strong>All Grout & Tile Services</strong><span>See the methods and tiled surfaces we work on.</span></a>
+            <a href="#estimate"><strong>Instant Quote</strong><span>Tell us what needs attention.</span></a>
           </div></div>
         </div>
         <div class="nav-group">
@@ -150,14 +164,16 @@ footer a{text-decoration:underline;text-underline-offset:3px}
   </nav>
   <main class="hero-inner">
     <section class="hero-copy">
-      <p class="eyebrow">CHARLOTTE, NC · SHOWER & GROUT RESTORATION</p>
-      <h1>Shower Regrouting & Tile and Grout Restoration in Charlotte, NC</h1>
-      <p class="intro">Professional shower regrouting, grout cleaning and sealing, and tile repair—completed with care, attention to detail, and a clean finish. Bring your shower and tile back to life without replacing what can be restored.</p>
+      <p class="eyebrow">CHARLOTTE, NC · GROUT & TILE RESTORATION</p>
+      <h1>Grout & Tile Restoration in Charlotte, NC</h1>
+      <p class="intro">Regrouting, grout cleaning, skim coating and sealing for showers, tile floors, backsplashes and tiled countertops. We refresh the grout around the tile you already love—with careful preparation, quality workmanship and a clean finish.</p>
       <div class="trust">
-        <span class="trust-item"><span class="trust-icon google-g">G</span><span><span class="stars">★★★★★</span><br>5.0 on Google · 10 reviews</span></span>
-        <span class="trust-item"><span class="thumb-icon">t</span><span><span class="stars">★★★★★</span><br>5.0 on Thumbtack</span></span>
-        <span class="trust-item"><span class="trust-icon">▤</span>1-Year Workmanship Warranty</span>
-        <span class="trust-item"><span class="trust-icon">⚒</span>5 Years of Experience</span>
+        <a class="trust-item trust-link" href="tel:+19802923737" aria-label="Call Triple J at 980-292-3737"><span class="trust-icon"><svg viewBox="0 0 28 28" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M24 18.5v3a2 2 0 0 1-2.2 2 20 20 0 0 1-8.7-3.1 19.4 19.4 0 0 1-6-6A20 20 0 0 1 4 5.7a2 2 0 0 1 2-2.2h3a2 2 0 0 1 2 1.7c.1 1 .4 2 .7 2.9a2 2 0 0 1-.5 2.1L10 11.4a16 16 0 0 0 6.6 6.6l1.2-1.2a2 2 0 0 1 2.1-.5c.9.3 1.9.6 2.9.7a2 2 0 0 1 1.2 1.5Z"/></svg></span><span>(980) 292-3737</span></a>
+        <a class="trust-item trust-link" href="https://www.google.com/search?q=Triple+J+Grout+%26+Tile+Charlotte+NC+reviews" target="_blank" rel="noopener" aria-label="Find Triple J Grout and Tile Google reviews"><span class="google-g" aria-label="Google"><svg viewBox="0 0 48 48" role="img" aria-hidden="true"><path fill="#4285F4" d="M43.6 24.5c0-1.4-.1-2.8-.4-4.1H24v7.8h11a9.4 9.4 0 0 1-4.1 6.2v5.1h6.6c3.9-3.6 6.1-8.9 6.1-15Z"/><path fill="#34A853" d="M24 44c5.5 0 10.1-1.8 13.5-4.9l-6.6-5.1c-1.8 1.2-4.1 2-6.9 2-5.3 0-9.8-3.6-11.4-8.4H5.8v5.3A20 20 0 0 0 24 44Z"/><path fill="#FBBC05" d="M12.6 27.6a12 12 0 0 1 0-7.2v-5.3H5.8a20 20 0 0 0 0 17.8l6.8-5.3Z"/><path fill="#EA4335" d="M24 12c3 0 5.7 1 7.8 3.1l5.8-5.8C34.1 6.1 29.5 4 24 4A20 20 0 0 0 5.8 15.1l6.8 5.3C14.2 15.6 18.7 12 24 12Z"/></svg></span><span class="trust-copy"><span class="stars">★★★★★</span><span>5.0 on Google · 11 reviews</span></span></a>
+        <a class="trust-item trust-link" href="https://www.thumbtack.com/" target="_blank" rel="noopener" aria-label="View Triple J on Thumbtack"><span class="thumb-icon" aria-label="Thumbtack"><svg viewBox="0 0 24 24" role="img" aria-hidden="true"><path fill="#009FD9" d="M6.18 6.38h11.69v2.68H6.17zm7.27 3.8v3.14c0 3.23-.02 3.74-.14 4.36a7.95 7.95 0 0 1-1.3 2.87c-.03 0-.78-1.35-.9-1.62-.17-.4-.3-.8-.4-1.25l-.09-.41-.02-5.78.16-.2a3.3 3.3 0 0 1 2.44-1.1zM12 0A12 12 0 0 0 0 12a12 12 0 0 0 12 12 12 12 0 0 0 12-12A12 12 0 0 0 12 0Z"/></svg></span><span class="trust-copy"><span class="stars">★★★★★</span><span>5.0 on Thumbtack</span></span></a>
+        <span class="trust-item trust-secondary"><span class="trust-icon"><svg viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4.5h16l5 5V35H7V4.5z"/><path d="M27.5 4.8v7h6M13 17h14M13 22h14M13 27h8"/><path d="m20 30.5 2.2 2.2 4.3-4.5"/></svg></span>1-Year Workmanship Warranty</span>
+        <span class="trust-item trust-secondary"><span class="trust-icon"><svg viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><path d="M8 25.5 25.5 8l7 7L15 32.5z"/><path d="m18.5 15 6.5 6.5"/><path d="M22.5 10.5 28 5l6 6-5.5 5.5"/><path d="M10.5 28.5 14 32"/></svg></span>5+ Years of Experience</span>
+      <small class="brand-credit">Thumbtack and the T Logos are trademarks of Thumbtack, Inc.</small>
       </div>
     </section>
     <aside class="quote" id="estimate" aria-label="Free estimate form">
@@ -167,9 +183,11 @@ footer a{text-decoration:underline;text-underline-offset:3px}
           <button class="choice" data-service="Shower Regrouting">Shower Regrouting</button>
           <button class="choice" data-service="Shower Restoration">Shower Restoration</button>
           <button class="choice" data-service="Grout Cleaning & Sealing">Grout Cleaning & Sealing</button>
-          <button class="choice" data-service="Tile Floor Regrouting">Tile Floor Regrouting</button>
+          <button class="choice" data-service="Grout Skim Coating">Grout Skim Coating</button>
+          <button class="choice" data-service="Tile Floor Restoration">Tile Floor Restoration</button>
+          <button class="choice" data-service="Backsplash or Countertop">Backsplash or Countertop</button>
           <button class="choice" data-service="Tile Repair & Replacement">Tile Repair & Replacement</button>
-          <button class="choice" data-service="Backsplash Restoration">Backsplash Restoration</button>
+          <button class="choice" data-service="Outdoor Tile & Grout">Outdoor Tile & Grout</button>
           <button class="choice" data-service="Multiple Areas">Multiple Areas</button>
           <button class="choice" data-service="Not Sure">Not Sure</button>
         </div>
@@ -189,12 +207,23 @@ footer a{text-decoration:underline;text-underline-offset:3px}
   </main>
 </header>
 <section class="below" id="services">
-  <h2>Beautifully restored. Not unnecessarily replaced.</h2>
-  <p>From shower grout repair to tile and grout cleaning, sealing and regrouting, we help Charlotte homeowners get more life out of the tile they already have.</p>
+  <h2>Grout & tile care for the surfaces you use every day.</h2>
+  <p>We clean, regrout, skim coat and seal tile grout on showers, floors, backsplashes, tiled countertops and select outdoor surfaces. We assess the material and condition first, then recommend the right restoration method without repeating the same service under different names.</p>
   <div class="mini-grid" id="projects">
-    <article class="mini-card"><img src="./assets/shower-restoration.jpg" alt="Triple J shower restoration project showing refreshed shower tile and grout"><div><h3>Shower Restoration</h3><p>Refresh worn grout, shower corners and tiled surfaces.</p></div></article>
-    <article class="mini-card"><img src="./assets/shower-detail.jpg" alt="Close-up of restored shower grout detail"><div><h3>Grout Repair & Regrouting</h3><p>Replace deteriorated grout and renew the finished look.</p></div></article>
-    <article class="mini-card"><img src="./assets/grout-floor.jpg" alt="Tile floor grout cleaning and restoration project"><div><h3>Tile & Grout Cleaning</h3><p>Clean and protect suitable tile and grout surfaces.</p></div></article>
+    <article class="mini-card"><img src="./assets/shower-restoration.jpg" alt="Shower tile and grout restoration"><div><h3>Showers & Bathrooms</h3><p>Shower regrouting, grout cleaning, sealing, skim coating and restoration of tiled bathroom surfaces.</p></div></article>
+    <article class="mini-card"><img src="./assets/grout-floor.jpg" alt="Tile floor grout cleaning and restoration"><div><h3>Tile Floors</h3><p>Regrouting, grout cleaning and sealing, and compatible skim-coat applications for tiled floors.</p></div></article>
+    <article class="mini-card"><img src="./assets/shower-detail.jpg" alt="Detailed tile grout restoration"><div><h3>Backsplashes & Countertops</h3><p>Refresh grout lines on kitchen and bathroom backsplashes and tiled countertops with cleaning, regrouting or sealing as appropriate.</p></div></article>
+  </div>
+  <div class="service-details">
+    <h3>Our grout and tile services</h3>
+    <ul>
+      <li><strong>Regrouting:</strong> remove deteriorated grout where needed and install fresh grout suited to the tile and application.</li>
+      <li><strong>Grout skim coating:</strong> clean and prepare existing grout, then apply a fresh compatible layer where the condition and product allow.</li>
+      <li><strong>Grout cleaning:</strong> deep-clean suitable grout to lift embedded soil and improve its appearance.</li>
+      <li><strong>Grout sealing:</strong> apply an appropriate sealer to compatible grout; some grout types do not require sealing.</li>
+      <li><strong>Tile repair and replacement:</strong> address damaged or loose tiles when the surrounding installation allows.</li>
+    </ul>
+    <p>Not every surface or grout condition is a candidate for skim coating or sealing. We assess the area first and recommend an appropriate approach.</p>
   </div>
 </section>
 <footer id="about">

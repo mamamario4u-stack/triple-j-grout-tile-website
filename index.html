@@ -24,7 +24,9 @@ button{font:inherit}
 .brand-combined{display:block;width:300px;height:80px;object-fit:contain;object-position:left center;flex:none;filter:drop-shadow(1px 0 0 rgba(7,27,49,.95)) drop-shadow(-1px 0 0 rgba(7,27,49,.95)) drop-shadow(0 1px 0 rgba(7,27,49,.95)) drop-shadow(0 -1px 0 rgba(7,27,49,.95)) drop-shadow(0 2px 3px rgba(7,27,49,.45))}
 .nav-links{display:flex;align-items:stretch;justify-content:space-evenly;gap:14px;flex:1;height:100%}
 .nav-group{position:relative;display:flex;align-items:center}
-.nav-trigger{height:100%;display:flex;align-items:center;gap:10px;padding:0 17px;border:0;background:transparent;color:var(--navy);font-size:14px;font-weight:600;white-space:nowrap;cursor:pointer;position:relative}
+.nav-trigger{height:100%;display:flex;align-items:center;gap:10px;padding:0 17px;border:0;background:transparent;color:#fff;font-size:14px;font-weight:600;white-space:nowrap;cursor:pointer;position:relative;transition:color .22s ease}
+.site-nav.on-light .nav-trigger{color:var(--navy)}
+.site-nav.on-light .nav-trigger:after{background:var(--gold-dark)}
 .nav-trigger:after{content:"";position:absolute;height:2px;left:17px;right:17px;bottom:17px;background:var(--gold);transform:scaleX(0);transform-origin:left;transition:transform .24s ease}
 .nav-group:hover .nav-trigger:after,.nav-group:focus-within .nav-trigger:after,.nav-group.open .nav-trigger:after{transform:scaleX(1)}
 .chevron{width:8px;height:8px;border-right:1.5px solid currentColor;border-bottom:1.5px solid currentColor;transform:rotate(45deg) translateY(-2px);transition:transform .25s ease;margin-left:1px}
@@ -242,7 +244,7 @@ document.addEventListener("click",e=>{if(!e.target.closest(".nav-group"))groups.
 document.addEventListener("keydown",e=>{if(e.key==="Escape")groups.forEach(g=>{g.classList.remove("open");g.querySelector(".nav-trigger").setAttribute("aria-expanded","false")})});
 const nav=document.getElementById("siteNav");let lastY=window.scrollY;
 window.addEventListener("scroll",()=>{
-  const y=window.scrollY;nav.classList.toggle("scrolled",y>30);
+  const y=window.scrollY;nav.classList.toggle("scrolled",y>30);const hero=document.querySelector(".hero");const heroBottom=hero?hero.getBoundingClientRect().bottom:0;nav.classList.toggle("on-light",heroBottom<=nav.offsetHeight);
   if(y<90)nav.classList.remove("nav-hidden");
   else if(y>lastY+5)nav.classList.add("nav-hidden");
   else if(y<lastY-5)nav.classList.remove("nav-hidden");
